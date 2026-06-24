@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:#05070f;color:#eaf2ff;font-family:'Inter',sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  ::selection{background:rgba(45,212,255,.25)}
+  @keyframes omx-pulse{0%,100%{opacity:.45}50%{opacity:1}}
+</style>
+</helmet>
+
+<div data-screen-label="About" style="position:relative;width:100%;min-height:100vh;background:radial-gradient(120% 60% at 50% -5%,rgba(45,212,255,.1),transparent 55%),#05070f">
+  <dc-import name="SiteNav" active="About" hint-size="100%,80px"></dc-import>
+
+  <section style="position:relative;max-width:900px;margin:0 auto;padding:160px 40px 40px;text-align:center">
+    <span style="display:inline-flex;align-items:center;gap:9px;padding:8px 16px;border:1px solid rgba(45,212,255,.3);border-radius:30px;background:rgba(45,212,255,.06);font-size:12px;letter-spacing:.2em;color:#7fe8ff;margin-bottom:24px"><span style="width:6px;height:6px;border-radius:50%;background:#2dd4ff;box-shadow:0 0 10px #2dd4ff;animation:omx-pulse 2s infinite"></span>ABOUT OMYNX LABS</span>
+    <h1 style="font-family:'Space Grotesk';font-weight:700;font-size:clamp(32px,4.6vw,56px);line-height:1.05;letter-spacing:-.02em">Practical, measurable, <span style="background:linear-gradient(120deg,#2dd4ff,#8b6cff);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent">business-focused security.</span></h1>
+    <p style="margin:20px auto 0;max-width:660px;font-size:17px;line-height:1.6;color:#9fb0c8">An AI-native cybersecurity, GRC and security product company helping enterprises and MSMEs secure AI, cloud, data, applications, identities and digital operations.</p>
+  </section>
+
+  <section style="position:relative;max-width:1080px;margin:0 auto;padding:30px 40px 30px;display:flex;flex-direction:column;gap:20px">
+    <div style="display:grid;grid-template-columns:1fr;gap:20px" data-grid2>
+      <div style="border:1px solid rgba(255,255,255,.08);border-radius:20px;background:linear-gradient(165deg,rgba(255,255,255,.035),rgba(255,255,255,.01));padding:30px">
+        <h3 style="font-family:'Space Grotesk';font-weight:600;font-size:20px;color:#7fe8ff">Our Story</h3>
+        <p style="margin-top:12px;font-size:14.5px;line-height:1.7;color:#9fb0c8">Omynx Labs was founded to close the gap between fast-moving enterprise technology — especially AI — and the security and governance that should travel with it. We combine defence-grade research heritage with hands-on enterprise product engineering.</p>
+      </div>
+      <div style="border:1px solid rgba(255,255,255,.08);border-radius:20px;background:linear-gradient(165deg,rgba(255,255,255,.035),rgba(255,255,255,.01));padding:30px">
+        <h3 style="font-family:'Space Grotesk';font-weight:600;font-size:20px;color:#b9a6ff">Our Mission</h3>
+        <p style="margin-top:12px;font-size:14.5px;line-height:1.7;color:#9fb0c8">To help organizations become secure, compliant, ransomware-resilient, cloud-ready and AI-safe — through advisory, services, product-led security platforms and managed programs that produce measurable outcomes.</p>
+      </div>
+      <div style="border:1px solid rgba(255,255,255,.08);border-radius:20px;background:linear-gradient(165deg,rgba(255,255,255,.035),rgba(255,255,255,.01));padding:30px">
+        <h3 style="font-family:'Space Grotesk';font-weight:600;font-size:20px;color:#7fe8ff">Our Vision</h3>
+        <p style="margin-top:12px;font-size:14.5px;line-height:1.7;color:#9fb0c8">To build trusted, modular, enterprise-ready AI security infrastructure for the next generation of autonomous systems — India-built, with global ambition.</p>
+      </div>
+      <div style="border:1px solid rgba(255,255,255,.08);border-radius:20px;background:linear-gradient(165deg,rgba(255,255,255,.035),rgba(255,255,255,.01));padding:30px">
+        <h3 style="font-family:'Space Grotesk';font-weight:600;font-size:20px;color:#6ee7b7">Security Philosophy</h3>
+        <p style="margin-top:12px;font-size:14.5px;line-height:1.7;color:#9fb0c8">Security should be understandable, prioritized and tied to business value — not fear. We translate technical risk into board-ready decisions and a clear, executable roadmap.</p>
+      </div>
+    </div>
+
+    <div style="border:1px solid rgba(255,255,255,.08);border-radius:22px;background:linear-gradient(165deg,rgba(255,255,255,.035),rgba(255,255,255,.01));padding:34px">
+      <h3 style="font-family:'Space Grotesk';font-weight:700;font-size:22px;text-align:center;margin-bottom:8px">Why Omynx Labs</h3>
+      <div style="display:grid;grid-template-columns:1fr;gap:14px;margin-top:20px" data-whygrid>
+        <div style="display:flex;gap:12px;align-items:flex-start"><span style="color:#2dd4ff;font-size:18px">◈</span><div><div style="font-size:15px;font-weight:600;color:#eaf2ff">Services + Products</div><div style="font-size:13px;color:#9fb0c8;line-height:1.55;margin-top:3px">Advisory depth plus product-led AI, cloud, SOC and GRC capability.</div></div></div>
+        <div style="display:flex;gap:12px;align-items:flex-start"><span style="color:#8b6cff;font-size:18px">◈</span><div><div style="font-size:15px;font-weight:600;color:#eaf2ff">Founder credibility</div><div style="font-size:13px;color:#9fb0c8;line-height:1.55;margin-top:3px">Defence R&amp;D, former C-DAC CISO leadership and AI security authorship.</div></div></div>
+        <div style="display:flex;gap:12px;align-items:flex-start"><span style="color:#34d399;font-size:18px">◈</span><div><div style="font-size:15px;font-weight:600;color:#eaf2ff">Thought leadership</div><div style="font-size:13px;color:#9fb0c8;line-height:1.55;margin-top:3px">Blogs, a cyber-intelligence newsletter and the book "AI Security".</div></div></div>
+        <div style="display:flex;gap:12px;align-items:flex-start"><span style="color:#2dd4ff;font-size:18px">◈</span><div><div style="font-size:15px;font-weight:600;color:#eaf2ff">Conversion-focused</div><div style="font-size:13px;color:#9fb0c8;line-height:1.55;margin-top:3px">Every engagement starts with a practical 90-day roadmap.</div></div></div>
+      </div>
+      <div style="text-align:center;margin-top:28px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap">
+        <a href="Founders.dc.html" style="display:inline-flex;align-items:center;gap:9px;font-size:15px;font-weight:700;color:#05070f;background:linear-gradient(135deg,#2dd4ff,#8b6cff);padding:14px 26px;border-radius:30px;text-decoration:none" style-hover="transform:translateY(-2px)">Meet the Founders →</a>
+        <a href="Contact.dc.html" style="display:inline-flex;align-items:center;gap:9px;font-size:15px;font-weight:600;color:#eaf2ff;border:1px solid rgba(255,255,255,.16);padding:14px 26px;border-radius:30px;text-decoration:none" style-hover="border-color:rgba(45,212,255,.45)">Book a Cyber Risk Call</a>
+      </div>
+    </div>
+  </section>
+
+  <div style="height:60px"></div>
+  <dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  componentDidMount(){
+    const apply = () => {
+      const w = window.innerWidth;
+      const g = document.querySelector('[data-grid2]');
+      if (g) g.style.gridTemplateColumns = w > 760 ? '1fr 1fr' : '1fr';
+      const wg = document.querySelector('[data-whygrid]');
+      if (wg) wg.style.gridTemplateColumns = w > 620 ? '1fr 1fr' : '1fr';
+    };
+    apply(); this._a = apply;
+    window.addEventListener('resize', apply);
+  }
+  componentWillUnmount(){ window.removeEventListener('resize', this._a); }
+  renderVals(){ return {}; }
+}
+</script>
+</body>
+</html>

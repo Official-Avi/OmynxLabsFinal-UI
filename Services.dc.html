@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:#05070f;color:#eaf2ff;font-family:'Inter',sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  ::selection{background:rgba(45,212,255,.25)}
+  @keyframes omx-pulse{0%,100%{opacity:.45}50%{opacity:1}}
+</style>
+</helmet>
+
+<div data-screen-label="Services" style="position:relative;width:100%;min-height:100vh;background:radial-gradient(120% 60% at 50% -5%,rgba(45,212,255,.1),transparent 55%),#05070f">
+  <dc-import name="SiteNav" active="Services" hint-size="100%,80px"></dc-import>
+
+  <section style="position:relative;max-width:1240px;margin:0 auto;padding:160px 40px 50px;text-align:center">
+    <span style="display:inline-flex;align-items:center;gap:9px;padding:8px 16px;border:1px solid rgba(45,212,255,.3);border-radius:30px;background:rgba(45,212,255,.06);font-size:12px;letter-spacing:.2em;color:#7fe8ff;margin-bottom:24px"><span style="width:6px;height:6px;border-radius:50%;background:#2dd4ff;box-shadow:0 0 10px #2dd4ff;animation:omx-pulse 2s infinite"></span>SERVICES</span>
+    <h1 style="font-family:'Space Grotesk';font-weight:700;font-size:clamp(34px,5vw,62px);line-height:1.04;letter-spacing:-.02em;max-width:880px;margin:0 auto">Cybersecurity services built for <span style="background:linear-gradient(120deg,#2dd4ff,#8b6cff);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent">business outcomes.</span></h1>
+    <p style="margin:20px auto 0;max-width:680px;font-size:17px;line-height:1.6;color:#9fb0c8">From advisory to runtime — a complete set of security service lines, each tied to a measurable business result and a clear next step.</p>
+  </section>
+
+  <section style="position:relative;max-width:1240px;margin:0 auto;padding:20px 40px 100px">
+    <div style="display:grid;grid-template-columns:1fr;gap:20px" data-grid3>
+      <a id="virtual-ciso" href="Contact.dc.html" data-card style="scroll-margin-top:110px;text-decoration:none;border:1px solid rgba(255,255,255,.08);border-radius:20px;padding:28px;background:linear-gradient(165deg,rgba(255,255,255,.035),rgba(255,255,255,.01));transition:border-color .35s,transform .35s,box-shadow .35s;display:flex;flex-direction:column" style-hover="border-color:rgba(45,212,255,.45);transform:translateY(-6px);box-shadow:0 24px 60px rgba(45,212,255,.12)">
+        <div style="width:48px;height:48px;border-radius:13px;background:rgba(45,212,255,.1);border:1px solid rgba(45,212,255,.3);display:flex;align-items:center;justify-content:center;color:#7fe8ff;margin-bottom:48px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 2.6v5.2c0 4.3-3 6.8-7 8.2-4-1.4-7-3.9-7-8.2V5.6L12 3z"/></svg></div>
+        <h3 style="font-family:'Space Grotesk';font-weight:600;font-size:20px">Virtual CISO Advisory</h3>
+        <p style="margin-top:10px;font-size:14px;line-height:1.6;color:#9fb0c8;flex:1">Strategic cybersecurity leadership for organizations without a full-time CISO — governance, roadmap, board reporting and risk ownership.</p>
+        <span style="margin-top:16px;font-size:12px;color:#7c8aa3">Outcome · <span style="color:#cfe0f5">Board-ready security program</span></span>
+        <span style="margin-top:16px;display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:#2dd4ff">Discuss vCISO Engagement →</span>
+      </a>
+      <a id="grc" href="Contact.dc.html" data-card style="scroll-margin-top:110px;text-decoration:none;border:1px solid rgba(255,255,255,.08);border-radius:20px;padding:28px;background:linear-gradient(165deg,rgba(255,255,255,.035),rgba(255,255,255,.01));transition:border-color .35s,transform .35s,box-shadow .35s;display:flex;flex-direction:column" style-hover="border-color:rgba(139,108,255,.45);transform:translateY(-6px);box-shadow:0 24px 60px rgba(139,108,255,.12)">
+        <div style="width:48px;height:48px;border-radius:13px;background:rgba(139,108,255,.1);border:1px solid rgba(139,108,255,.3);display:flex;align-items:center;justify-content:center;color:#b9a6ff;margin-bottom:48px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9.5 14l1.8 1.8L15 12"/></svg></div>
+        <h3 style="font-family:'Space Grotesk';font-weight:600;font-size:20px">GRC Advisory & Audit Readiness</h3>
+        <p style="margin-top:10px;font-size:14px;line-height:1.6;color:#9fb0c8;flex:1">Governance frameworks, risk management, ISO 27001 and DPDP readiness, control mapping and audit evidence preparation.</p>
+        <span style="margin-top:16px;font-size:12px;color:#7c8aa3">Outcome · <span style="color:#cfe0f5">Audit-ready, less risk</span></span>
+        <span style="margin-top:16px;display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:#8b6cff">Start GRC Readiness →</span>
+      </a>
+      <a id="vapt" href="Contact.dc.html" data-card style="scroll-margin-top:110px;text-decoration:none;border:1px solid rgba(255,255,255,.08);border-radius:20px;padding:28px;background:linear-gradient(165deg,rgba(255,255,255,.035),rgba(255,255,255,.01));transition:border-color .35s,transform .35s,box-shadow .35s;display:flex;flex-direction:column" style-hover="border-color:rgba(45,212,255,.45);transform:translateY(-6px);box-shadow:0 24px 60px rgba(45,212,255,.12)">
+        <div style="width:48px;height:48px;border-radius:13px;background:rgba(245,158,11,.1);border:1px solid rgba(245,158,11,.3);display:flex;align-items:center;justify-content:center;color:#ffd27f;margin-bottom:48px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"/><path d="M20.5 20.5l-4-4"/></svg></div>
+        <h3 style="font-family:'Space Grotesk';font-weight:600;font-size:20px">VAPT & Security Testing</h3>
+        <p style="margin-top:10px;font-size:14px;line-height:1.6;color:#9fb0c8;flex:1">Web, API, network, cloud and infrastructure testing — OWASP Top 10, remediation support and retesting included.</p>
+        <span style="margin-top:16px;font-size:12px;color:#7c8aa3">Outcome · <span style="color:#cfe0f5">Risks found before attackers</span></span>
+        <span style="margin-top:16px;display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:#2dd4ff">Request VAPT Proposal →</span>
+      </a>
+      <a id="cloud-security" href="Contact.dc.html" data-card style="scroll-margin-top:110px;text-decoration:none;border:1px solid rgba(255,255,255,.08);border-radius:20px;padding:28px;background:linear-gradient(165deg,rgba(255,255,255,.035),rgba(255,255,255,.01));transition:border-color .35s,transform .35s,box-shadow .35s;display:flex;flex-direction:column" style-hover="border-color:rgba(45,212,255,.45);transform:translateY(-6px);box-shadow:0 24px 60px rgba(45,212,255,.12)">
+        <div style="width:48px;height:48px;border-radius:13px;background:rgba(45,212,255,.1);border:1px solid rgba(45,212,255,.3);display:flex;align-items:center;justify-content:center;color:#9fd8ff;margin-bottom:48px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M17 18a4 4 0 0 0 .4-8 6 6 0 0 0-11.5 1.6A3.6 3.6 0 0 0 6.5 18z"/></svg></div>
+        <h3 style="font-family:'Space Grotesk';font-weight:600;font-size:20px">Cloud Security Assessment</h3>
+        <p style="margin-top:10px;font-size:14px;line-height:1.6;color:#9fb0c8;flex:1">AWS, Azure and GCP reviews — misconfiguration, IAM and privilege risk, workload, container and Kubernetes hardening.</p>
+        <span style="margin-top:16px;font-size:12px;color:#7c8aa3">Outcome · <span style="color:#cfe0f5">Cloud risk made visible</span></span>
+        <span style="margin-top:16px;display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:#2dd4ff">Assess Cloud Security →</span>
+      </a>
+      <a id="ai-security" href="Contact.dc.html" data-card style="scroll-margin-top:110px;text-decoration:none;border:1px solid rgba(139,108,255,.25);border-radius:20px;padding:28px;background:linear-gradient(165deg,rgba(139,108,255,.08),rgba(255,255,255,.01));transition:border-color .35s,transform .35s,box-shadow .35s;display:flex;flex-direction:column" style-hover="border-color:rgba(139,108,255,.55);transform:translateY(-6px);box-shadow:0 24px 60px rgba(139,108,255,.16)">
+        <div style="width:48px;height:48px;border-radius:13px;background:rgba(139,108,255,.12);border:1px solid rgba(139,108,255,.35);display:flex;align-items:center;justify-content:center;color:#b9a6ff;margin-bottom:48px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="6.5" y="6.5" width="11" height="11" rx="2"/><rect x="10" y="10" width="4" height="4" rx="1"/><path d="M9.5 2.5v3M14.5 2.5v3M9.5 18.5v3M14.5 18.5v3M2.5 9.5h3M2.5 14.5h3M18.5 9.5h3M18.5 14.5h3"/></svg></div>
+        <h3 style="font-family:'Space Grotesk';font-weight:600;font-size:20px">AI Security & GenAI Governance</h3>
+        <p style="margin-top:10px;font-size:14px;line-height:1.6;color:#9fb0c8;flex:1">Prompt-injection testing, RAG security review, AI DLP, LLM threat modeling, AI usage policy and secure AI architecture.</p>
+        <span style="margin-top:16px;font-size:12px;color:#7c8aa3">Outcome · <span style="color:#cfe0f5">Safe-to-ship AI systems</span></span>
+        <span style="margin-top:16px;display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:#8b6cff">Review AI Security Risk →</span>
+      </a>
+      <a id="mdr" href="Contact.dc.html" data-card style="scroll-margin-top:110px;text-decoration:none;border:1px solid rgba(255,255,255,.08);border-radius:20px;padding:28px;background:linear-gradient(165deg,rgba(255,255,255,.035),rgba(255,255,255,.01));transition:border-color .35s,transform .35s,box-shadow .35s;display:flex;flex-direction:column" style-hover="border-color:rgba(52,211,153,.45);transform:translateY(-6px);box-shadow:0 24px 60px rgba(52,211,153,.12)">
+        <div style="width:48px;height:48px;border-radius:13px;background:rgba(52,211,153,.1);border:1px solid rgba(52,211,153,.3);display:flex;align-items:center;justify-content:center;color:#6ee7b7;margin-bottom:48px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h3.5l2.5-7 4 14 2.5-7H21"/></svg></div>
+        <h3 style="font-family:'Space Grotesk';font-weight:600;font-size:20px">Managed Detection & Response</h3>
+        <p style="margin-top:10px;font-size:14px;line-height:1.6;color:#9fb0c8;flex:1">24×7 monitoring, alert triage, incident response coordination, SIEM integration, threat intel and monthly executive reporting.</p>
+        <span style="margin-top:16px;font-size:12px;color:#7c8aa3">Outcome · <span style="color:#cfe0f5">Faster threat response</span></span>
+        <span style="margin-top:16px;display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:#34d399">Discuss MDR Coverage →</span>
+      </a>
+      <a id="siem-soc" href="Contact.dc.html" data-card style="scroll-margin-top:110px;text-decoration:none;border:1px solid rgba(255,255,255,.08);border-radius:20px;padding:28px;background:linear-gradient(165deg,rgba(255,255,255,.035),rgba(255,255,255,.01));transition:border-color .35s,transform .35s,box-shadow .35s;display:flex;flex-direction:column" style-hover="border-color:rgba(139,108,255,.45);transform:translateY(-6px);box-shadow:0 24px 60px rgba(139,108,255,.12)">
+        <div style="width:48px;height:48px;border-radius:13px;background:rgba(139,108,255,.1);border:1px solid rgba(139,108,255,.3);display:flex;align-items:center;justify-content:center;color:#b9a6ff;margin-bottom:48px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4.5" width="17" height="6" rx="1.5"/><rect x="3.5" y="13.5" width="17" height="6" rx="1.5"/><path d="M7 7.5h.01M7 16.5h.01"/></svg></div>
+        <h3 style="font-family:'Space Grotesk';font-weight:600;font-size:20px">SIEM, SOC & Threat Monitoring</h3>
+        <p style="margin-top:10px;font-size:14px;line-height:1.6;color:#9fb0c8;flex:1">Log onboarding, SIEM rule tuning, SOAR playbooks, UEBA, alert correlation, use-case development and threat hunting.</p>
+        <span style="margin-top:16px;font-size:12px;color:#7c8aa3">Outcome · <span style="color:#cfe0f5">Tuned, actionable detection</span></span>
+        <span style="margin-top:16px;display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:#8b6cff">Build SOC Roadmap →</span>
+      </a>
+      <a id="data-security" href="Contact.dc.html" data-card style="scroll-margin-top:110px;text-decoration:none;border:1px solid rgba(255,255,255,.08);border-radius:20px;padding:28px;background:linear-gradient(165deg,rgba(255,255,255,.035),rgba(255,255,255,.01));transition:border-color .35s,transform .35s,box-shadow .35s;display:flex;flex-direction:column" style-hover="border-color:rgba(244,63,94,.4);transform:translateY(-6px);box-shadow:0 24px 60px rgba(244,63,94,.1)">
+        <div style="width:48px;height:48px;border-radius:13px;background:rgba(244,63,94,.1);border:1px solid rgba(244,63,94,.3);display:flex;align-items:center;justify-content:center;color:#ff8a9b;margin-bottom:48px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 2.6v5.2c0 4.3-3 6.8-7 8.2-4-1.4-7-3.9-7-8.2V5.6L12 3z"/><path d="M9.5 12l1.8 1.8L15 10"/></svg></div>
+        <h3 style="font-family:'Space Grotesk';font-weight:600;font-size:20px">Data Security & Governance</h3>
+        <p style="margin-top:10px;font-size:14px;line-height:1.6;color:#9fb0c8;flex:1">Data classification, discovery, DLP policy design, access review, retention, privacy controls and DPDP readiness.</p>
+        <span style="margin-top:16px;font-size:12px;color:#7c8aa3">Outcome · <span style="color:#cfe0f5">Sensitive data protected</span></span>
+        <span style="margin-top:16px;display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:#2dd4ff">Start Data Governance Review →</span>
+      </a>
+      <a id="ransomware" href="Contact.dc.html" data-card style="scroll-margin-top:110px;text-decoration:none;border:1px solid rgba(255,255,255,.08);border-radius:20px;padding:28px;background:linear-gradient(165deg,rgba(255,255,255,.035),rgba(255,255,255,.01));transition:border-color .35s,transform .35s,box-shadow .35s;display:flex;flex-direction:column" style-hover="border-color:rgba(245,158,11,.4);transform:translateY(-6px);box-shadow:0 24px 60px rgba(245,158,11,.1)">
+        <div style="width:48px;height:48px;border-radius:13px;background:rgba(245,158,11,.1);border:1px solid rgba(245,158,11,.3);display:flex;align-items:center;justify-content:center;color:#ffd27f;margin-bottom:48px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 2.6v5.2c0 4.3-3 6.8-7 8.2-4-1.4-7-3.9-7-8.2V5.6L12 3z"/><path d="M12 8.5v3.5M12 14.5h.01"/></svg></div>
+        <h3 style="font-family:'Space Grotesk';font-weight:600;font-size:20px">Ransomware Readiness</h3>
+        <p style="margin-top:10px;font-size:14px;line-height:1.6;color:#9fb0c8;flex:1">Backup and restore validation, endpoint hardening, phishing exposure review, IR playbooks and tabletop exercises.</p>
+        <span style="margin-top:16px;font-size:12px;color:#7c8aa3">Outcome · <span style="color:#cfe0f5">Recovery readiness score</span></span>
+        <span style="margin-top:16px;display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:#2dd4ff">Check Ransomware Readiness →</span>
+      </a>
+      <a id="attack-surface" href="Contact.dc.html" data-card style="scroll-margin-top:110px;text-decoration:none;border:1px solid rgba(255,255,255,.08);border-radius:20px;padding:28px;background:linear-gradient(165deg,rgba(255,255,255,.035),rgba(255,255,255,.01));transition:border-color .35s,transform .35s,box-shadow .35s;display:flex;flex-direction:column" style-hover="border-color:rgba(45,212,255,.45);transform:translateY(-6px);box-shadow:0 24px 60px rgba(45,212,255,.12)">
+        <div style="width:48px;height:48px;border-radius:13px;background:rgba(45,212,255,.1);border:1px solid rgba(45,212,255,.3);display:flex;align-items:center;justify-content:center;color:#7fe8ff;margin-bottom:48px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="7.5"/><circle cx="12" cy="12" r="3.5"/></svg></div>
+        <h3 style="font-family:'Space Grotesk';font-weight:600;font-size:20px">Attack Surface Management</h3>
+        <p style="margin-top:10px;font-size:14px;line-height:1.6;color:#9fb0c8;flex:1">External asset discovery, domain monitoring, exposed services, vulnerability prioritization and exposure scoring.</p>
+        <span style="margin-top:16px;font-size:12px;color:#7c8aa3">Outcome · <span style="color:#cfe0f5">Know your exposure</span></span>
+        <span style="margin-top:16px;display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:#2dd4ff">Map External Exposure →</span>
+      </a>
+    </div>
+
+    <div style="margin-top:48px;border-radius:24px;padding:1px;background:linear-gradient(135deg,rgba(45,212,255,.5),rgba(139,108,255,.4))">
+      <div style="border-radius:23px;background:radial-gradient(120% 140% at 50% 0%,rgba(45,212,255,.1),transparent 55%),linear-gradient(160deg,#0a0e1d,#06080f);padding:56px 40px;text-align:center">
+        <h2 style="font-family:'Space Grotesk';font-weight:700;font-size:clamp(28px,3.6vw,46px);line-height:1.06;max-width:640px;margin:0 auto">Not sure where to start?</h2>
+        <p style="margin:16px auto 0;max-width:520px;font-size:16px;color:#9fb0c8">Begin with a Cyber Health Check and get a practical 90-day cybersecurity roadmap.</p>
+        <a href="Contact.dc.html" style="margin-top:28px;display:inline-flex;align-items:center;gap:9px;font-size:15px;font-weight:700;color:#05070f;background:linear-gradient(135deg,#2dd4ff,#8b6cff);padding:15px 30px;border-radius:32px;text-decoration:none" style-hover="transform:translateY(-3px)">Book a Cyber Risk Call →</a>
+      </div>
+    </div>
+  </section>
+
+  <dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  componentDidMount(){
+    const apply = () => {
+      const w = window.innerWidth;
+      const g = document.querySelector('[data-grid3]');
+      if (g) g.style.gridTemplateColumns = w > 980 ? 'repeat(3,1fr)' : (w > 620 ? 'repeat(2,1fr)' : '1fr');
+    };
+    apply(); this._a = apply;
+    window.addEventListener('resize', apply);
+  }
+  componentWillUnmount(){ window.removeEventListener('resize', this._a); }
+  renderVals(){ return {}; }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,855 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:#05070f;color:#eaf2ff;font-family:'Inter',sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  ::selection{background:rgba(45,212,255,.25)}
+  @keyframes omx-marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+  @keyframes omx-pulse{0%,100%{opacity:.45}50%{opacity:1}}
+  @keyframes omx-blip{0%{transform:scale(.6);opacity:.9}100%{transform:scale(2.6);opacity:0}}
+  @keyframes omx-spin{to{transform:rotate(360deg)}}
+  @keyframes omx-flow{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+  @keyframes omx-ring{0%{transform:scale(1);opacity:.65}100%{transform:scale(1.65);opacity:0}}
+  @keyframes omx-bob{0%,100%{transform:translate(-50%,-50%) translateY(-2px)}50%{transform:translate(-50%,-50%) translateY(2px)}}
+</style>
+</helmet>
+
+<div data-screen-label="Omynx Labs Home" style="position:relative;width:100%;background:#05070f">
+
+  <div id="omx-prog" style="position:fixed;top:0;left:0;height:2px;width:100%;transform:scaleX(0);transform-origin:0 50%;background:linear-gradient(90deg,#2dd4ff,#8b6cff);z-index:120"></div>
+
+  <dc-import name="SiteNav" active="Home" hint-size="100%,80px"></dc-import>
+
+  <!-- ================= HERO : scroll-scrubbed 3D flythrough ================= -->
+  <section id="omx-hero" style="position:relative;height:340vh">
+    <div style="position:sticky;top:0;height:100vh;overflow:hidden">
+      <canvas id="omx-canvas" style="position:absolute;inset:0;width:100%;height:100%;display:block"></canvas>
+      <div style="position:absolute;inset:0;background:radial-gradient(120% 80% at 50% 8%,rgba(45,212,255,.10),transparent 55%),radial-gradient(100% 70% at 50% 110%,rgba(139,108,255,.16),transparent 60%);pointer-events:none"></div>
+      <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,7,15,.55) 0%,transparent 22%,transparent 60%,rgba(5,7,15,.85) 100%);pointer-events:none"></div>
+
+      <!-- chapter 0 -->
+      <div id="omx-ch0" style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:120px 24px 40px;z-index:3">
+        <div style="display:inline-flex;align-items:center;gap:9px;padding:8px 16px;border:1px solid rgba(45,212,255,.3);border-radius:30px;background:rgba(45,212,255,.06);font-size:12px;letter-spacing:.2em;color:#7fe8ff;margin-bottom:28px">
+          <span style="width:6px;height:6px;border-radius:50%;background:#2dd4ff;box-shadow:0 0 10px #2dd4ff;animation:omx-pulse 2s infinite"></span>
+          AI-NATIVE CYBERSECURITY &amp; GOVERNANCE
+        </div>
+        <h1 style="font-family:'Space Grotesk';font-weight:700;font-size:clamp(38px,6.6vw,90px);line-height:1.02;letter-spacing:-.02em;max-width:1100px;text-wrap:balance">
+          Cybersecurity, AI Security and<br><span style="background:linear-gradient(120deg,#2dd4ff 0%,#8b6cff 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent">GRC for Modern Enterprises</span>
+        </h1>
+        <p style="margin-top:26px;max-width:680px;font-size:clamp(15px,1.5vw,19px);line-height:1.6;color:#9fb0c8;text-wrap:pretty">
+          Omynx Labs helps organizations become secure, compliant, ransomware-resilient, cloud-ready and AI-safe — through GRC, VAPT, Virtual CISO, AI SOC, MDR, Cloud Security and AI Security solutions.
+        </p>
+        <div style="display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:38px">
+          <a href="Contact.dc.html" style="display:flex;align-items:center;gap:9px;font-size:15px;font-weight:600;color:#05070f;background:linear-gradient(135deg,#2dd4ff,#8b6cff);padding:15px 28px;border-radius:32px;text-decoration:none;box-shadow:0 12px 34px rgba(45,212,255,.3)" style-hover="transform:translateY(-3px);box-shadow:0 18px 44px rgba(139,108,255,.5)" data-magnetic>Book a Cyber Risk Call →</a>
+          <a href="#solutions" style="display:flex;align-items:center;gap:9px;font-size:15px;font-weight:600;color:#eaf2ff;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.14);padding:15px 28px;border-radius:32px;text-decoration:none;backdrop-filter:blur(8px)" style-hover="background:rgba(255,255,255,.09);border-color:rgba(45,212,255,.4)">Explore Services</a>
+        </div>
+        <div style="margin-top:52px;display:flex;flex-direction:column;align-items:center;gap:14px">
+          <span style="font-size:12px;letter-spacing:.18em;color:#6b7a93">TRUSTED ACROSS REGULATED &amp; HIGH-RISK SECTORS</span>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center;opacity:.85">
+            <span style="font-size:12.5px;color:#9fb0c8;border:1px solid rgba(255,255,255,.1);padding:7px 13px;border-radius:20px">Manufacturing</span>
+            <span style="font-size:12.5px;color:#9fb0c8;border:1px solid rgba(255,255,255,.1);padding:7px 13px;border-radius:20px">Healthcare</span>
+            <span style="font-size:12.5px;color:#9fb0c8;border:1px solid rgba(255,255,255,.1);padding:7px 13px;border-radius:20px">BFSI Vendors</span>
+            <span style="font-size:12.5px;color:#9fb0c8;border:1px solid rgba(255,255,255,.1);padding:7px 13px;border-radius:20px">Public Sector</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- chapter 1 -->
+      <div id="omx-ch1" style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 24px;z-index:3;opacity:0">
+        <span style="font-size:12px;letter-spacing:.24em;color:#7fe8ff;margin-bottom:22px">ONE SECURITY PARTNER · END TO END</span>
+        <h2 style="font-family:'Space Grotesk';font-weight:700;font-size:clamp(32px,5vw,68px);line-height:1.05;letter-spacing:-.02em;max-width:980px">From advisory to runtime — secured end&nbsp;to&nbsp;end.</h2>
+        <div style="display:flex;flex-wrap:wrap;gap:12px;justify-content:center;max-width:760px;margin-top:40px">
+          <span style="font-family:'Space Grotesk';font-size:15px;color:#cfe0f5;border:1px solid rgba(45,212,255,.28);background:rgba(45,212,255,.05);padding:11px 20px;border-radius:30px">VAPT</span>
+          <span style="font-family:'Space Grotesk';font-size:15px;color:#cfe0f5;border:1px solid rgba(45,212,255,.28);background:rgba(45,212,255,.05);padding:11px 20px;border-radius:30px">Virtual CISO</span>
+          <span style="font-family:'Space Grotesk';font-size:15px;color:#cfe0f5;border:1px solid rgba(139,108,255,.32);background:rgba(139,108,255,.06);padding:11px 20px;border-radius:30px">AI SOC</span>
+          <span style="font-family:'Space Grotesk';font-size:15px;color:#cfe0f5;border:1px solid rgba(139,108,255,.32);background:rgba(139,108,255,.06);padding:11px 20px;border-radius:30px">MDR</span>
+          <span style="font-family:'Space Grotesk';font-size:15px;color:#cfe0f5;border:1px solid rgba(45,212,255,.28);background:rgba(45,212,255,.05);padding:11px 20px;border-radius:30px">Cloud Security</span>
+          <span style="font-family:'Space Grotesk';font-size:15px;color:#cfe0f5;border:1px solid rgba(45,212,255,.28);background:rgba(45,212,255,.05);padding:11px 20px;border-radius:30px">GRC &amp; Compliance</span>
+          <span style="font-family:'Space Grotesk';font-size:15px;color:#cfe0f5;border:1px solid rgba(139,108,255,.32);background:rgba(139,108,255,.06);padding:11px 20px;border-radius:30px">SIEM/SOC</span>
+          <span style="font-family:'Space Grotesk';font-size:15px;color:#cfe0f5;border:1px solid rgba(45,212,255,.28);background:rgba(45,212,255,.05);padding:11px 20px;border-radius:30px">Data Security</span>
+        </div>
+      </div>
+
+      <!-- chapter 2 -->
+      <div id="omx-ch2" style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 24px;z-index:3;opacity:0">
+        <span style="font-size:12px;letter-spacing:.24em;color:#b9a6ff;margin-bottom:22px">SENTINEL-AI · RUNTIME GOVERNANCE</span>
+        <h2 style="font-family:'Space Grotesk';font-weight:700;font-size:clamp(32px,5vw,66px);line-height:1.05;letter-spacing:-.02em;max-width:960px">Govern, monitor and secure your <span style="background:linear-gradient(120deg,#8b6cff,#2dd4ff);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent">AI systems at runtime.</span></h2>
+        <p style="margin-top:24px;max-width:640px;font-size:clamp(15px,1.5vw,18px);line-height:1.6;color:#9fb0c8">Prompt-injection detection, RAG security controls, AI policy enforcement and model-interaction monitoring — for agents, copilots and autonomous systems.</p>
+        <a href="#aisec" style="margin-top:34px;display:flex;align-items:center;gap:9px;font-size:15px;font-weight:600;color:#05070f;background:linear-gradient(135deg,#8b6cff,#2dd4ff);padding:15px 28px;border-radius:32px;text-decoration:none;box-shadow:0 12px 34px rgba(139,108,255,.34)" style-hover="transform:translateY(-3px)">Secure Your AI Systems →</a>
+      </div>
+
+      <div id="omx-scrollhint" style="position:absolute;bottom:30px;left:50%;transform:translateX(-50%);z-index:4;display:flex;flex-direction:column;align-items:center;gap:8px;color:#6b7a93;font-size:11px;letter-spacing:.2em">
+        SCROLL
+        <span style="width:22px;height:34px;border:1px solid rgba(255,255,255,.2);border-radius:12px;position:relative;display:block">
+          <span style="position:absolute;top:6px;left:50%;transform:translateX(-50%);width:3px;height:7px;border-radius:2px;background:#2dd4ff;animation:omx-pulse 1.6s infinite"></span>
+        </span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SOLUTIONS + DASHBOARD ================= -->
+  <section id="solutions" style="position:relative;padding:120px 40px;max-width:1240px;margin:0 auto">
+    <div style="display:grid;grid-template-columns:1fr;gap:56px;align-items:center" data-grid2>
+      <div data-reveal style="opacity:0;transform:translateY(40px);transition:opacity .9s cubic-bezier(.22,.61,.36,1),transform .9s cubic-bezier(.22,.61,.36,1)">
+        <span style="font-size:12px;letter-spacing:.22em;color:#7fe8ff">SOLUTIONS</span>
+        <h2 style="font-family:'Space Grotesk';font-weight:700;font-size:clamp(30px,3.6vw,52px);line-height:1.06;letter-spacing:-.02em;margin-top:18px;max-width:520px">Streamline complex security operations.</h2>
+        <p style="margin-top:22px;font-size:16px;line-height:1.65;color:#9fb0c8;max-width:480px">Consolidate governance, testing, monitoring and response into one measurable program — and get a practical 90-day cybersecurity roadmap your board can read.</p>
+        <div style="display:flex;gap:14px;margin-top:32px;flex-wrap:wrap">
+          <a href="Contact.dc.html" style="display:flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:#05070f;background:linear-gradient(135deg,#2dd4ff,#8b6cff);padding:13px 24px;border-radius:30px;text-decoration:none" style-hover="transform:translateY(-2px)">Start a Cyber Health Check →</a>
+          <a href="#products" style="display:flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:#eaf2ff;border:1px solid rgba(255,255,255,.14);padding:13px 24px;border-radius:30px;text-decoration:none" style-hover="border-color:rgba(45,212,255,.4)">View Products</a>
+        </div>
+      </div>
+      <div data-reveal style="opacity:0;transform:translateY(40px);transition:opacity 1s .12s cubic-bezier(.22,.61,.36,1),transform 1s .12s cubic-bezier(.22,.61,.36,1)">
+        <div style="position:relative;border-radius:22px;padding:1px;background:linear-gradient(135deg,rgba(45,212,255,.5),rgba(139,108,255,.3),rgba(255,255,255,.04))">
+          <div style="border-radius:21px;background:linear-gradient(160deg,#0b1120,#070b16);padding:24px">
+            <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:20px">
+              <div style="display:flex;align-items:center;gap:10px">
+                <span style="width:9px;height:9px;border-radius:50%;background:#34d399;box-shadow:0 0 10px #34d399"></span>
+                <span style="font-size:13px;color:#cfe0f5;font-weight:600">Enterprise Cyber Risk · Live</span>
+              </div>
+              <span style="font-size:11px;color:#6b7a93;font-family:'Space Grotesk'">SOC · 24×7</span>
+            </div>
+            <div style="display:grid;grid-template-columns:1.1fr 1fr;gap:14px">
+              <div style="grid-row:span 2;border:1px solid rgba(255,255,255,.07);border-radius:14px;padding:18px;background:rgba(255,255,255,.02);display:flex;flex-direction:column;justify-content:space-between">
+                <span style="font-size:12px;color:#9fb0c8">Risk Score</span>
+                <div style="display:flex;align-items:flex-end;gap:6px;margin:8px 0">
+                  <span style="font-family:'Space Grotesk';font-weight:700;font-size:46px;line-height:1;color:#2dd4ff">82</span>
+                  <span style="font-size:13px;color:#34d399;margin-bottom:8px">▲ Healthy</span>
+                </div>
+                <div style="height:7px;border-radius:6px;background:rgba(255,255,255,.07);overflow:hidden"><div data-bar style="height:100%;width:82%;border-radius:6px;background:linear-gradient(90deg,#2dd4ff,#8b6cff)"></div></div>
+                <div style="display:flex;justify-content:space-between;margin-top:14px;font-size:11px;color:#6b7a93"><span>Critical risks</span><span style="color:#f59e0b">4 open</span></div>
+              </div>
+              <div style="border:1px solid rgba(255,255,255,.07);border-radius:14px;padding:14px;background:rgba(255,255,255,.02)">
+                <span style="font-size:11.5px;color:#9fb0c8">Cloud Posture</span>
+                <div style="font-family:'Space Grotesk';font-weight:600;font-size:22px;margin-top:6px;color:#eaf2ff">A−</div>
+                <div style="height:5px;border-radius:5px;background:rgba(255,255,255,.07);margin-top:8px;overflow:hidden"><div data-bar style="height:100%;width:88%;background:#34d399;border-radius:5px"></div></div>
+              </div>
+              <div style="border:1px solid rgba(255,255,255,.07);border-radius:14px;padding:14px;background:rgba(255,255,255,.02)">
+                <span style="font-size:11.5px;color:#9fb0c8">Compliance</span>
+                <div style="font-family:'Space Grotesk';font-weight:600;font-size:22px;margin-top:6px;color:#eaf2ff">91%</div>
+                <div style="height:5px;border-radius:5px;background:rgba(255,255,255,.07);margin-top:8px;overflow:hidden"><div data-bar style="height:100%;width:91%;background:linear-gradient(90deg,#2dd4ff,#34d399);border-radius:5px"></div></div>
+              </div>
+            </div>
+            <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px">
+              <div style="border:1px solid rgba(255,255,255,.07);border-radius:12px;padding:12px;background:rgba(255,255,255,.02)">
+                <span style="font-size:11px;color:#9fb0c8">AI Alerts</span>
+                <div style="font-family:'Space Grotesk';font-weight:600;font-size:18px;color:#8b6cff;margin-top:4px">12</div>
+              </div>
+              <div style="border:1px solid rgba(255,255,255,.07);border-radius:12px;padding:12px;background:rgba(255,255,255,.02)">
+                <span style="font-size:11px;color:#9fb0c8">VAPT Findings</span>
+                <div style="font-family:'Space Grotesk';font-weight:600;font-size:18px;color:#f59e0b;margin-top:4px">27</div>
+              </div>
+              <div style="border:1px solid rgba(255,255,255,.07);border-radius:12px;padding:12px;background:rgba(255,255,255,.02)">
+                <span style="font-size:11px;color:#9fb0c8">MDR Status</span>
+                <div style="font-family:'Space Grotesk';font-weight:600;font-size:18px;color:#34d399;margin-top:4px">Active</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= COMPLIANCE MARQUEE ================= -->
+  <section style="position:relative;padding:18px 0;border-top:1px solid rgba(255,255,255,.05);border-bottom:1px solid rgba(255,255,255,.05);overflow:hidden">
+    <div style="text-align:center;font-size:11px;letter-spacing:.24em;color:#6b7a93;margin-bottom:18px">FRAMEWORKS · PLATFORMS · STANDARDS WE ALIGN TO</div>
+    <div style="display:flex;width:max-content;animation:omx-marquee 28s linear infinite;gap:60px;white-space:nowrap;opacity:.7">
+      <div data-mq style="display:flex;gap:60px"></div>
+      <div data-mq style="display:flex;gap:60px"></div>
+    </div>
+  </section>
+
+  <!-- ================= FEATURES 3 CARDS ================= -->
+  <section id="products" style="position:relative;padding:120px 40px;max-width:1240px;margin:0 auto">
+    <div style="text-align:center;max-width:640px;margin:0 auto" data-reveal>
+      <span style="font-size:12px;letter-spacing:.22em;color:#7fe8ff">CAPABILITIES</span>
+      <h2 style="font-family:'Space Grotesk';font-weight:700;font-size:clamp(30px,3.6vw,52px);line-height:1.06;letter-spacing:-.02em;margin-top:16px">The defensive depth modern enterprises need.</h2>
+      <p style="margin-top:18px;font-size:16px;line-height:1.6;color:#9fb0c8">Product-led security across AI, cloud and the SOC — backed by hands-on advisory and testing.</p>
+    </div>
+    <div style="display:grid;grid-template-columns:1fr;gap:22px;margin-top:56px" data-grid3>
+      <div data-reveal data-card style="opacity:0;transform:translateY(40px);transition:opacity .8s cubic-bezier(.22,.61,.36,1),transform .8s cubic-bezier(.22,.61,.36,1),border-color .4s,box-shadow .4s;border:1px solid rgba(255,255,255,.08);border-radius:20px;padding:28px;background:linear-gradient(165deg,rgba(255,255,255,.035),rgba(255,255,255,.01))" style-hover="border-color:rgba(45,212,255,.45);box-shadow:0 24px 60px rgba(45,212,255,.12);transform:translateY(-6px)">
+        <div style="width:48px;height:48px;border-radius:13px;background:linear-gradient(135deg,rgba(45,212,255,.22),rgba(45,212,255,.05));border:1px solid rgba(45,212,255,.3);display:flex;align-items:center;justify-content:center;margin-bottom:60px;font-size:20px">◈</div>
+        <h3 style="font-family:'Space Grotesk';font-weight:600;font-size:21px">AI Security</h3>
+        <p style="margin-top:10px;font-size:14.5px;line-height:1.6;color:#9fb0c8">Detect prompt injection, RAG leakage and model risk — with runtime governance for agents and copilots.</p>
+      </div>
+      <div data-reveal data-card style="opacity:0;transform:translateY(40px);transition:opacity .8s .1s cubic-bezier(.22,.61,.36,1),transform .8s .1s cubic-bezier(.22,.61,.36,1),border-color .4s,box-shadow .4s;border:1px solid rgba(255,255,255,.08);border-radius:20px;padding:28px;background:linear-gradient(165deg,rgba(255,255,255,.035),rgba(255,255,255,.01))" style-hover="border-color:rgba(139,108,255,.45);box-shadow:0 24px 60px rgba(139,108,255,.12);transform:translateY(-6px)">
+        <div style="width:48px;height:48px;border-radius:13px;background:linear-gradient(135deg,rgba(139,108,255,.22),rgba(139,108,255,.05));border:1px solid rgba(139,108,255,.3);display:flex;align-items:center;justify-content:center;margin-bottom:60px;font-size:20px">☁</div>
+        <h3 style="font-family:'Space Grotesk';font-weight:600;font-size:21px">Cloud Security</h3>
+        <p style="margin-top:10px;font-size:14.5px;line-height:1.6;color:#9fb0c8">Continuous posture visibility across AWS, Azure and GCP — misconfigurations, IAM risk and exposure scored.</p>
+      </div>
+      <div data-reveal data-card style="opacity:0;transform:translateY(40px);transition:opacity .8s .2s cubic-bezier(.22,.61,.36,1),transform .8s .2s cubic-bezier(.22,.61,.36,1),border-color .4s,box-shadow .4s;border:1px solid rgba(255,255,255,.08);border-radius:20px;padding:28px;background:linear-gradient(165deg,rgba(255,255,255,.035),rgba(255,255,255,.01))" style-hover="border-color:rgba(52,211,153,.45);box-shadow:0 24px 60px rgba(52,211,153,.12);transform:translateY(-6px)">
+        <div style="width:48px;height:48px;border-radius:13px;background:linear-gradient(135deg,rgba(52,211,153,.22),rgba(52,211,153,.05));border:1px solid rgba(52,211,153,.3);display:flex;align-items:center;justify-content:center;margin-bottom:60px;font-size:20px">◎</div>
+        <h3 style="font-family:'Space Grotesk';font-weight:600;font-size:21px">AI SOC &amp; MDR</h3>
+        <p style="margin-top:10px;font-size:14.5px;line-height:1.6;color:#9fb0c8">AI-assisted triage, threat correlation and 24×7 managed detection &amp; response with executive reporting.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= NUMBERED STICKY FEATURES ================= -->
+  <section id="omx-sticky" style="position:relative;padding:60px 40px 120px;max-width:1240px;margin:0 auto">
+    <div style="text-align:center;margin-bottom:30px" data-reveal>
+      <span style="font-size:12px;letter-spacing:.22em;color:#7fe8ff">HOW IT WORKS</span>
+      <h2 style="font-family:'Space Grotesk';font-weight:700;font-size:clamp(28px,3.4vw,48px);line-height:1.08;letter-spacing:-.02em;margin-top:14px">Built for clarity, control and outcomes.</h2>
+    </div>
+    <div style="display:grid;grid-template-columns:1fr;gap:48px" data-grid2sticky>
+      <div style="display:flex;flex-direction:column;gap:0">
+        <div data-feat="0" style="min-height:78vh;display:flex;flex-direction:column;justify-content:center;border-top:1px solid rgba(255,255,255,.07);padding:30px 0">
+          <span style="font-family:'Space Grotesk';font-size:13px;color:#6b7a93;letter-spacing:.2em">FEATURE 01</span>
+          <h3 style="font-family:'Space Grotesk';font-weight:700;font-size:clamp(26px,3vw,40px);line-height:1.08;margin-top:14px;max-width:440px">Unify governance, risk &amp; compliance.</h3>
+          <p style="margin-top:16px;font-size:15.5px;line-height:1.65;color:#9fb0c8;max-width:420px">One control plane maps risks, controls and audit evidence — ISO 27001 and DPDP readiness without the spreadsheet sprawl.</p>
+          <a href="Contact.dc.html" style="margin-top:24px;display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:#2dd4ff;text-decoration:none">Start GRC Readiness →</a>
+        </div>
+        <div data-feat="1" style="min-height:78vh;display:flex;flex-direction:column;justify-content:center;border-top:1px solid rgba(255,255,255,.07);padding:30px 0">
+          <span style="font-family:'Space Grotesk';font-size:13px;color:#6b7a93;letter-spacing:.2em">FEATURE 02</span>
+          <h3 style="font-family:'Space Grotesk';font-weight:700;font-size:clamp(26px,3vw,40px);line-height:1.08;margin-top:14px;max-width:440px">Executive cyber-risk visibility.</h3>
+          <p style="margin-top:16px;font-size:15.5px;line-height:1.65;color:#9fb0c8;max-width:420px">Turn telemetry into board-ready insight — risk scoring, MITRE ATT&amp;CK mapping and monthly executive summaries.</p>
+          <a href="Contact.dc.html" style="margin-top:24px;display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:#8b6cff;text-decoration:none">See AI SOC Demo →</a>
+        </div>
+        <div data-feat="2" style="min-height:78vh;display:flex;flex-direction:column;justify-content:center;border-top:1px solid rgba(255,255,255,.07);padding:30px 0">
+          <span style="font-family:'Space Grotesk';font-size:13px;color:#6b7a93;letter-spacing:.2em">FEATURE 03</span>
+          <h3 style="font-family:'Space Grotesk';font-weight:700;font-size:clamp(26px,3vw,40px);line-height:1.08;margin-top:14px;max-width:440px">Connect your security stack.</h3>
+          <p style="margin-top:16px;font-size:15.5px;line-height:1.65;color:#9fb0c8;max-width:420px">Integrate SIEM, cloud and endpoint telemetry with containment playbooks and response coordination.</p>
+          <a href="Contact.dc.html" style="margin-top:24px;display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:#34d399;text-decoration:none">Build MDR Plan →</a>
+        </div>
+      </div>
+      <div style="position:sticky;top:0;height:100vh;display:flex;align-items:center;justify-content:center" data-stickyvisual>
+        <div style="position:relative;width:100%;max-width:460px;aspect-ratio:1/1;border-radius:24px;border:1px solid rgba(255,255,255,.08);background:linear-gradient(160deg,#0b1120,#070b16);overflow:hidden">
+          <div data-fv="0" style="position:absolute;inset:0;padding:28px;display:flex;flex-direction:column;transition:opacity .6s,transform .6s">
+            <span style="font-size:12px;color:#7fe8ff;letter-spacing:.18em">GRC CONTROL PLANE</span>
+            <div style="margin-top:18px;display:flex;flex-direction:column;gap:10px;flex:1;justify-content:center">
+              <div style="display:flex;justify-content:space-between;font-size:13px;color:#cfe0f5">ISO 27001<span style="color:#34d399">94%</span></div>
+              <div style="height:8px;border-radius:6px;background:rgba(255,255,255,.07);overflow:hidden"><div style="height:100%;width:94%;background:linear-gradient(90deg,#2dd4ff,#8b6cff);border-radius:6px"></div></div>
+              <div style="display:flex;justify-content:space-between;font-size:13px;color:#cfe0f5;margin-top:8px">DPDP Readiness<span style="color:#2dd4ff">88%</span></div>
+              <div style="height:8px;border-radius:6px;background:rgba(255,255,255,.07);overflow:hidden"><div style="height:100%;width:88%;background:linear-gradient(90deg,#2dd4ff,#34d399);border-radius:6px"></div></div>
+              <div style="display:flex;justify-content:space-between;font-size:13px;color:#cfe0f5;margin-top:8px">Audit Evidence<span style="color:#f59e0b">76%</span></div>
+              <div style="height:8px;border-radius:6px;background:rgba(255,255,255,.07);overflow:hidden"><div style="height:100%;width:76%;background:linear-gradient(90deg,#f59e0b,#2dd4ff);border-radius:6px"></div></div>
+            </div>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
+              <div style="border:1px solid rgba(255,255,255,.07);border-radius:12px;padding:12px"><div style="font-size:11px;color:#9fb0c8">Controls mapped</div><div style="font-family:'Space Grotesk';font-weight:600;font-size:20px;margin-top:4px">142</div></div>
+              <div style="border:1px solid rgba(255,255,255,.07);border-radius:12px;padding:12px"><div style="font-size:11px;color:#9fb0c8">Open gaps</div><div style="font-family:'Space Grotesk';font-weight:600;font-size:20px;margin-top:4px;color:#f59e0b">9</div></div>
+            </div>
+          </div>
+          <div data-fv="1" style="position:absolute;inset:0;padding:28px;display:flex;flex-direction:column;opacity:0;transition:opacity .6s,transform .6s">
+            <span style="font-size:12px;color:#b9a6ff;letter-spacing:.18em">AI SOC · INCIDENT QUEUE</span>
+            <div style="margin-top:18px;display:flex;flex-direction:column;gap:10px;flex:1">
+              <div style="display:flex;align-items:center;gap:12px;border:1px solid rgba(244,63,94,.3);background:rgba(244,63,94,.06);border-radius:12px;padding:13px"><span style="width:8px;height:8px;border-radius:50%;background:#f43f5e;box-shadow:0 0 10px #f43f5e"></span><div style="flex:1"><div style="font-size:13px;color:#eaf2ff">Credential exfiltration</div><div style="font-size:11px;color:#9fb0c8">Endpoint · T1059</div></div><span style="font-size:12px;color:#f43f5e;font-family:'Space Grotesk'">98</span></div>
+              <div style="display:flex;align-items:center;gap:12px;border:1px solid rgba(245,158,11,.3);background:rgba(245,158,11,.05);border-radius:12px;padding:13px"><span style="width:8px;height:8px;border-radius:50%;background:#f59e0b"></span><div style="flex:1"><div style="font-size:13px;color:#eaf2ff">Anomalous cloud login</div><div style="font-size:11px;color:#9fb0c8">Azure AD · T1078</div></div><span style="font-size:12px;color:#f59e0b;font-family:'Space Grotesk'">71</span></div>
+              <div style="display:flex;align-items:center;gap:12px;border:1px solid rgba(255,255,255,.08);border-radius:12px;padding:13px"><span style="width:8px;height:8px;border-radius:50%;background:#2dd4ff"></span><div style="flex:1"><div style="font-size:13px;color:#eaf2ff">Suspicious agent action</div><div style="font-size:11px;color:#9fb0c8">Copilot · triaged</div></div><span style="font-size:12px;color:#2dd4ff;font-family:'Space Grotesk'">44</span></div>
+            </div>
+            <div style="border:1px solid rgba(139,108,255,.3);background:rgba(139,108,255,.06);border-radius:12px;padding:13px;font-size:12.5px;color:#cfe0f5">⚡ Analyst copilot: auto-isolated host, opened response playbook.</div>
+          </div>
+          <div data-fv="2" style="position:absolute;inset:0;padding:28px;display:flex;flex-direction:column;opacity:0;transition:opacity .6s,transform .6s">
+            <span style="display:flex;align-items:center;gap:8px;font-size:12px;color:#7fe8ff;letter-spacing:.18em"><span style="width:7px;height:7px;border-radius:50%;background:#34d399;box-shadow:0 0 9px #34d399;animation:omx-pulse 1.6s infinite"></span>LIVE INTEGRATION · STREAMING</span>
+            <div style="flex:1;position:relative;margin:8px 0">
+              <canvas id="omx-fabric" style="position:absolute;inset:0;width:100%;height:100%;z-index:0"></canvas>
+              <span style="position:absolute;left:19%;top:22%;transform:translate(-50%,-50%);font-size:11px;color:#cfe0f5;border:1px solid rgba(45,212,255,.3);border-radius:10px;padding:7px 11px;background:rgba(10,16,32,.9)">SIEM</span>
+              <span style="position:absolute;left:81%;top:22%;transform:translate(-50%,-50%);font-size:11px;color:#cfe0f5;border:1px solid rgba(139,108,255,.32);border-radius:10px;padding:7px 11px;background:rgba(10,16,32,.9)">Cloud</span>
+              <span style="position:absolute;left:19%;top:82%;transform:translate(-50%,-50%);font-size:11px;color:#cfe0f5;border:1px solid rgba(52,211,153,.32);border-radius:10px;padding:7px 11px;background:rgba(10,16,32,.9)">EDR</span>
+              <span style="position:absolute;left:81%;top:82%;transform:translate(-50%,-50%);font-size:11px;color:#cfe0f5;border:1px solid rgba(45,212,255,.3);border-radius:10px;padding:7px 11px;background:rgba(10,16,32,.9)">Threat Intel</span>
+              <div style="position:absolute;left:50%;top:50%;width:78px;height:78px;z-index:2;animation:omx-bob 4s ease-in-out infinite">
+                <span style="position:absolute;inset:0;border-radius:19px;background:linear-gradient(135deg,#2dd4ff,#8b6cff);display:flex;align-items:center;justify-content:center;font-family:'Space Grotesk';font-weight:700;color:#05070f;box-shadow:0 0 38px rgba(45,212,255,.55)">MDR</span>
+                <span style="position:absolute;inset:0;border-radius:19px;border:1.5px solid rgba(45,212,255,.6);animation:omx-ring 2.4s ease-out infinite"></span>
+                <span style="position:absolute;inset:0;border-radius:19px;border:1.5px solid rgba(139,108,255,.5);animation:omx-ring 2.4s ease-out 1.2s infinite"></span>
+              </div>
+            </div>
+            <div style="border:1px solid rgba(255,255,255,.07);border-radius:12px;padding:13px;font-size:12.5px;color:#9fb0c8">Live telemetry streaming · 6 sources · auto-triage active</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= AI SECURITY SPOTLIGHT ================= -->
+  <section id="aisec" style="position:relative;padding:110px 40px;overflow:hidden">
+    <div style="position:absolute;inset:0;background:radial-gradient(80% 60% at 80% 20%,rgba(139,108,255,.14),transparent 60%),radial-gradient(70% 60% at 10% 90%,rgba(45,212,255,.1),transparent 60%);pointer-events:none"></div>
+    <div style="position:relative;max-width:1240px;margin:0 auto;display:grid;grid-template-columns:1fr;gap:56px;align-items:center" data-grid2>
+      <div data-reveal>
+        <span style="display:inline-flex;align-items:center;gap:8px;font-size:12px;letter-spacing:.2em;color:#b9a6ff;border:1px solid rgba(139,108,255,.3);background:rgba(139,108,255,.06);padding:7px 14px;border-radius:30px">SENTINEL-AI · AI SECURITY PRODUCTS</span>
+        <h2 style="font-family:'Space Grotesk';font-weight:700;font-size:clamp(30px,3.8vw,54px);line-height:1.05;letter-spacing:-.02em;margin-top:20px;max-width:520px">Security for the AI you’re already shipping.</h2>
+        <p style="margin-top:20px;font-size:16px;line-height:1.65;color:#9fb0c8;max-width:480px">An AI security governance and runtime-protection platform for monitoring, controlling and securing enterprise AI systems — agents, RAG pipelines, copilots and model workflows.</p>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:30px;max-width:480px">
+          <div style="display:flex;align-items:center;gap:10px;font-size:14px;color:#cfe0f5"><span style="color:#8b6cff">◆</span>Prompt-injection detection</div>
+          <div style="display:flex;align-items:center;gap:10px;font-size:14px;color:#cfe0f5"><span style="color:#8b6cff">◆</span>RAG security controls</div>
+          <div style="display:flex;align-items:center;gap:10px;font-size:14px;color:#cfe0f5"><span style="color:#8b6cff">◆</span>AI policy enforcement</div>
+          <div style="display:flex;align-items:center;gap:10px;font-size:14px;color:#cfe0f5"><span style="color:#8b6cff">◆</span>Data-leakage prevention</div>
+          <div style="display:flex;align-items:center;gap:10px;font-size:14px;color:#cfe0f5"><span style="color:#8b6cff">◆</span>Model-interaction monitoring</div>
+          <div style="display:flex;align-items:center;gap:10px;font-size:14px;color:#cfe0f5"><span style="color:#8b6cff">◆</span>Tool &amp; agent governance</div>
+        </div>
+        <a href="Contact.dc.html" style="margin-top:32px;display:inline-flex;align-items:center;gap:9px;font-size:15px;font-weight:600;color:#05070f;background:linear-gradient(135deg,#8b6cff,#2dd4ff);padding:14px 26px;border-radius:30px;text-decoration:none" style-hover="transform:translateY(-3px)">Secure Your AI Systems →</a>
+      </div>
+      <div data-reveal style="opacity:0;transform:translateY(40px);transition:opacity 1s .1s cubic-bezier(.22,.61,.36,1),transform 1s .1s cubic-bezier(.22,.61,.36,1)">
+        <div style="border-radius:22px;padding:1px;background:linear-gradient(135deg,rgba(139,108,255,.55),rgba(45,212,255,.3),rgba(255,255,255,.04))">
+          <div style="border-radius:21px;background:linear-gradient(160deg,#0d1024,#080a16);padding:24px">
+            <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:18px">
+              <span style="font-size:13px;color:#cfe0f5;font-weight:600">AI Security Control Center</span>
+              <span style="font-size:11px;color:#b9a6ff;border:1px solid rgba(139,108,255,.3);border-radius:20px;padding:4px 10px">runtime</span>
+            </div>
+            <div style="display:flex;gap:12px;margin-bottom:14px">
+              <div style="flex:1;border:1px solid rgba(139,108,255,.25);border-radius:14px;padding:16px;background:rgba(139,108,255,.05)">
+                <span style="font-size:11.5px;color:#9fb0c8">Model Risk Score</span>
+                <div style="font-family:'Space Grotesk';font-weight:700;font-size:34px;color:#8b6cff;margin-top:4px">High</div>
+              </div>
+              <div style="flex:1;border:1px solid rgba(255,255,255,.07);border-radius:14px;padding:16px">
+                <span style="font-size:11.5px;color:#9fb0c8">Policy Violations</span>
+                <div style="font-family:'Space Grotesk';font-weight:700;font-size:34px;color:#f59e0b;margin-top:4px">7</div>
+              </div>
+            </div>
+            <div style="display:flex;flex-direction:column;gap:9px">
+              <div style="position:relative;display:flex;align-items:center;gap:12px;border:1px solid rgba(244,63,94,.3);background:rgba(244,63,94,.06);border-radius:12px;padding:13px">
+                <span style="position:relative;width:8px;height:8px"><span style="position:absolute;inset:0;border-radius:50%;background:#f43f5e"></span><span style="position:absolute;inset:0;border-radius:50%;background:#f43f5e;animation:omx-blip 1.8s infinite"></span></span>
+                <div style="flex:1"><div style="font-size:13px;color:#eaf2ff">Prompt injection blocked</div><div style="font-size:11px;color:#9fb0c8">RAG endpoint · /support-bot</div></div>
+                <span style="font-size:11px;color:#f43f5e;font-family:'Space Grotesk'">CRITICAL</span>
+              </div>
+              <div style="display:flex;align-items:center;gap:12px;border:1px solid rgba(245,158,11,.3);background:rgba(245,158,11,.05);border-radius:12px;padding:13px">
+                <span style="width:8px;height:8px;border-radius:50%;background:#f59e0b"></span>
+                <div style="flex:1"><div style="font-size:13px;color:#eaf2ff">RAG leakage signal</div><div style="font-size:11px;color:#9fb0c8">Sensitive doc surfaced</div></div>
+                <span style="font-size:11px;color:#f59e0b;font-family:'Space Grotesk'">REVIEW</span>
+              </div>
+              <div style="display:flex;align-items:center;gap:12px;border:1px solid rgba(52,211,153,.25);background:rgba(52,211,153,.05);border-radius:12px;padding:13px">
+                <span style="width:8px;height:8px;border-radius:50%;background:#34d399"></span>
+                <div style="flex:1"><div style="font-size:13px;color:#eaf2ff">Agent action approved</div><div style="font-size:11px;color:#9fb0c8">Within policy · logged</div></div>
+                <span style="font-size:11px;color:#34d399;font-family:'Space Grotesk'">OK</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= INDUSTRIES ================= -->
+  <section id="industries" style="position:relative;padding:110px 40px;max-width:1240px;margin:0 auto">
+    <div style="text-align:center;max-width:620px;margin:0 auto" data-reveal>
+      <span style="font-size:12px;letter-spacing:.22em;color:#7fe8ff">INDUSTRIES</span>
+      <h2 style="font-family:'Space Grotesk';font-weight:700;font-size:clamp(30px,3.6vw,52px);line-height:1.06;letter-spacing:-.02em;margin-top:16px">Tailored for high-stakes sectors.</h2>
+    </div>
+    <div style="display:grid;grid-template-columns:1fr;gap:16px;margin-top:50px" data-grid4>
+      <div data-reveal data-card style="opacity:0;transform:translateY(34px);transition:all .7s cubic-bezier(.22,.61,.36,1);border:1px solid rgba(255,255,255,.08);border-radius:18px;padding:24px;background:rgba(255,255,255,.02)" style-hover="border-color:rgba(45,212,255,.4);transform:translateY(-5px)"><div style="font-size:24px;margin-bottom:38px">🏭</div><h3 style="font-family:'Space Grotesk';font-weight:600;font-size:18px">Manufacturing</h3><p style="margin-top:8px;font-size:13px;color:#9fb0c8;line-height:1.55">ERP downtime, plant exposure, ransomware, supplier access.</p></div>
+      <div data-reveal data-card style="opacity:0;transform:translateY(34px);transition:all .7s .06s cubic-bezier(.22,.61,.36,1);border:1px solid rgba(255,255,255,.08);border-radius:18px;padding:24px;background:rgba(255,255,255,.02)" style-hover="border-color:rgba(45,212,255,.4);transform:translateY(-5px)"><div style="font-size:24px;margin-bottom:38px">🏥</div><h3 style="font-family:'Space Grotesk';font-weight:600;font-size:18px">Healthcare</h3><p style="margin-top:8px;font-size:13px;color:#9fb0c8;line-height:1.55">Patient data protection, device risk, compliance readiness.</p></div>
+      <div data-reveal data-card style="opacity:0;transform:translateY(34px);transition:all .7s .12s cubic-bezier(.22,.61,.36,1);border:1px solid rgba(255,255,255,.08);border-radius:18px;padding:24px;background:rgba(255,255,255,.02)" style-hover="border-color:rgba(45,212,255,.4);transform:translateY(-5px)"><div style="font-size:24px;margin-bottom:38px">🎓</div><h3 style="font-family:'Space Grotesk';font-weight:600;font-size:18px">Education</h3><p style="margin-top:8px;font-size:13px;color:#9fb0c8;line-height:1.55">Identity sprawl, data governance, phishing exposure.</p></div>
+      <div data-reveal data-card style="opacity:0;transform:translateY(34px);transition:all .7s .18s cubic-bezier(.22,.61,.36,1);border:1px solid rgba(255,255,255,.08);border-radius:18px;padding:24px;background:rgba(255,255,255,.02)" style-hover="border-color:rgba(45,212,255,.4);transform:translateY(-5px)"><div style="font-size:24px;margin-bottom:38px">🏦</div><h3 style="font-family:'Space Grotesk';font-weight:600;font-size:18px">BFSI Vendors</h3><p style="margin-top:8px;font-size:13px;color:#9fb0c8;line-height:1.55">Third-party risk, audit demands, data security controls.</p></div>
+      <div data-reveal data-card style="opacity:0;transform:translateY(34px);transition:all .7s .1s cubic-bezier(.22,.61,.36,1);border:1px solid rgba(255,255,255,.08);border-radius:18px;padding:24px;background:rgba(255,255,255,.02)" style-hover="border-color:rgba(45,212,255,.4);transform:translateY(-5px)"><div style="font-size:24px;margin-bottom:38px">🚀</div><h3 style="font-family:'Space Grotesk';font-weight:600;font-size:18px">Startups &amp; SaaS</h3><p style="margin-top:8px;font-size:13px;color:#9fb0c8;line-height:1.55">VAPT, cloud hardening, security for enterprise sales.</p></div>
+      <div data-reveal data-card style="opacity:0;transform:translateY(34px);transition:all .7s .16s cubic-bezier(.22,.61,.36,1);border:1px solid rgba(255,255,255,.08);border-radius:18px;padding:24px;background:rgba(255,255,255,.02)" style-hover="border-color:rgba(45,212,255,.4);transform:translateY(-5px)"><div style="font-size:24px;margin-bottom:38px">🏛️</div><h3 style="font-family:'Space Grotesk';font-weight:600;font-size:18px">Public Sector</h3><p style="margin-top:8px;font-size:13px;color:#9fb0c8;line-height:1.55">National-scale resilience, threat hunting, governance.</p></div>
+    </div>
+  </section>
+
+  <!-- ================= FOUNDERS ================= -->
+  <section id="founders" style="position:relative;padding:110px 40px;max-width:1240px;margin:0 auto">
+    <div style="text-align:center;max-width:640px;margin:0 auto" data-reveal>
+      <span style="font-size:12px;letter-spacing:.22em;color:#7fe8ff">FOUNDERS</span>
+      <h2 style="font-family:'Space Grotesk';font-weight:700;font-size:clamp(30px,3.6vw,52px);line-height:1.06;letter-spacing:-.02em;margin-top:16px">Research-led leadership, boardroom-ready.</h2>
+      <p style="margin-top:18px;font-size:16px;line-height:1.6;color:#9fb0c8">Decades of combined R&amp;D, security engineering and governance experience — building Omynx Labs as an India-built company with global ambition.</p>
+    </div>
+    <div style="display:grid;grid-template-columns:1fr;gap:22px;margin-top:56px" data-grid3>
+      <div data-reveal data-card style="opacity:0;transform:translateY(40px);transition:opacity .8s cubic-bezier(.22,.61,.36,1),transform .8s cubic-bezier(.22,.61,.36,1),border-color .4s,box-shadow .4s;border:1px solid rgba(255,255,255,.08);border-radius:20px;padding:28px;background:linear-gradient(165deg,rgba(255,255,255,.035),rgba(255,255,255,.01))" style-hover="border-color:rgba(45,212,255,.4);transform:translateY(-6px)">
+        <div style="width:72px;height:72px;border-radius:18px;background:linear-gradient(135deg,#2dd4ff,#8b6cff);margin-bottom:20px"></div>
+        <h3 style="font-family:'Space Grotesk';font-weight:600;font-size:20px">Founder &amp; CEO</h3>
+        <div style="font-size:13px;color:#7fe8ff;margin-top:4px">Cybersecurity &amp; GRC Strategy</div>
+        <p style="margin-top:14px;font-size:14px;line-height:1.6;color:#9fb0c8">Enterprise security advisory, risk governance and building boardroom-ready security programs.</p>
+      </div>
+      <div data-reveal data-card style="opacity:0;transform:translateY(40px);transition:opacity .8s .1s cubic-bezier(.22,.61,.36,1),transform .8s .1s cubic-bezier(.22,.61,.36,1),border-color .4s,box-shadow .4s;border:1px solid rgba(255,255,255,.08);border-radius:20px;padding:28px;background:linear-gradient(165deg,rgba(255,255,255,.035),rgba(255,255,255,.01))" style-hover="border-color:rgba(139,108,255,.4);transform:translateY(-6px)">
+        <div style="width:72px;height:72px;border-radius:18px;background:linear-gradient(135deg,#8b6cff,#2dd4ff);margin-bottom:20px"></div>
+        <h3 style="font-family:'Space Grotesk';font-weight:600;font-size:20px">Co-Founder &amp; CTO</h3>
+        <div style="font-size:13px;color:#b9a6ff;margin-top:4px">AI Security &amp; Product</div>
+        <p style="margin-top:14px;font-size:14px;line-height:1.6;color:#9fb0c8">AI-native security research, runtime governance and the engineering behind Sentinel-AI.</p>
+      </div>
+      <div data-reveal data-card style="opacity:0;transform:translateY(40px);transition:opacity .8s .2s cubic-bezier(.22,.61,.36,1),transform .8s .2s cubic-bezier(.22,.61,.36,1),border-color .4s,box-shadow .4s;border:1px solid rgba(255,255,255,.08);border-radius:20px;padding:28px;background:linear-gradient(165deg,rgba(255,255,255,.035),rgba(255,255,255,.01))" style-hover="border-color:rgba(52,211,153,.4);transform:translateY(-6px)">
+        <div style="width:72px;height:72px;border-radius:18px;background:linear-gradient(135deg,#34d399,#2dd4ff);margin-bottom:20px"></div>
+        <h3 style="font-family:'Space Grotesk';font-weight:600;font-size:20px">Head of Advisory</h3>
+        <div style="font-size:13px;color:#7fe8ff;margin-top:4px">vCISO &amp; Compliance</div>
+        <p style="margin-top:14px;font-size:14px;line-height:1.6;color:#9fb0c8">Virtual CISO engagements, audit readiness and 90-day cybersecurity roadmaps for enterprises.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= STATS ================= -->
+  <section style="position:relative;padding:70px 40px;border-top:1px solid rgba(255,255,255,.05);border-bottom:1px solid rgba(255,255,255,.05)">
+    <div style="max-width:1240px;margin:0 auto;display:grid;grid-template-columns:repeat(2,1fr);gap:30px;text-align:center" data-statgrid>
+      <div data-reveal><div data-count="24" style="font-family:'Space Grotesk';font-weight:700;font-size:clamp(36px,4.4vw,60px);background:linear-gradient(120deg,#2dd4ff,#8b6cff);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent">24×7</div><div style="font-size:12.5px;letter-spacing:.14em;color:#9fb0c8;margin-top:8px">MANAGED DETECTION &amp; RESPONSE</div></div>
+      <div data-reveal><div data-count="90" style="font-family:'Space Grotesk';font-weight:700;font-size:clamp(36px,4.4vw,60px);background:linear-gradient(120deg,#2dd4ff,#8b6cff);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent">90-Day</div><div style="font-size:12.5px;letter-spacing:.14em;color:#9fb0c8;margin-top:8px">CYBERSECURITY ROADMAP</div></div>
+      <div data-reveal><div data-count="14" style="font-family:'Space Grotesk';font-weight:700;font-size:clamp(36px,4.4vw,60px);background:linear-gradient(120deg,#2dd4ff,#8b6cff);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent">14+</div><div style="font-size:12.5px;letter-spacing:.14em;color:#9fb0c8;margin-top:8px">SECURITY SERVICE LINES</div></div>
+      <div data-reveal><div data-count="36" style="font-family:'Space Grotesk';font-weight:700;font-size:clamp(36px,4.4vw,60px);background:linear-gradient(120deg,#2dd4ff,#8b6cff);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent">36+ yrs</div><div style="font-size:12.5px;letter-spacing:.14em;color:#9fb0c8;margin-top:8px">FOUNDING R&amp;D LEADERSHIP</div></div>
+    </div>
+  </section>
+
+  <!-- ================= TESTIMONIALS ================= -->
+  <section id="resources" style="position:relative;padding:110px 40px;max-width:1240px;margin:0 auto">
+    <div style="text-align:center;margin-bottom:50px" data-reveal>
+      <span style="font-size:12px;letter-spacing:.22em;color:#7fe8ff">SIGNALS OF TRUST</span>
+      <h2 style="font-family:'Space Grotesk';font-weight:700;font-size:clamp(30px,3.6vw,52px);line-height:1.06;letter-spacing:-.02em;margin-top:16px">What security &amp; risk leaders say.</h2>
+    </div>
+    <div style="display:grid;grid-template-columns:1fr;gap:20px" data-grid3>
+      <div data-reveal data-card style="opacity:0;transform:translateY(34px);transition:all .7s cubic-bezier(.22,.61,.36,1);border:1px solid rgba(255,255,255,.08);border-radius:20px;padding:28px;background:linear-gradient(165deg,rgba(255,255,255,.035),rgba(255,255,255,.01))" style-hover="border-color:rgba(45,212,255,.35);transform:translateY(-5px)">
+        <div style="color:#2dd4ff;font-size:30px;font-family:'Space Grotesk';line-height:1">“</div>
+        <p style="font-size:15.5px;line-height:1.6;color:#dbe6f5;margin-top:6px">The vCISO engagement gave our board a clear risk picture and a roadmap we could actually execute.</p>
+        <div style="display:flex;align-items:center;gap:12px;margin-top:24px"><div style="width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,#2dd4ff,#8b6cff)"></div><div><div style="font-size:14px;font-weight:600">Head of IT</div><div style="font-size:12px;color:#6b7a93">Manufacturing Group</div></div></div>
+      </div>
+      <div data-reveal data-card style="opacity:0;transform:translateY(34px);transition:all .7s .1s cubic-bezier(.22,.61,.36,1);border:1px solid rgba(255,255,255,.08);border-radius:20px;padding:28px;background:linear-gradient(165deg,rgba(255,255,255,.035),rgba(255,255,255,.01))" style-hover="border-color:rgba(139,108,255,.35);transform:translateY(-5px)">
+        <div style="color:#8b6cff;font-size:30px;font-family:'Space Grotesk';line-height:1">“</div>
+        <p style="font-size:15.5px;line-height:1.6;color:#dbe6f5;margin-top:6px">Their AI security review found prompt-injection and RAG leakage risks our team hadn’t considered.</p>
+        <div style="display:flex;align-items:center;gap:12px;margin-top:24px"><div style="width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,#8b6cff,#2dd4ff)"></div><div><div style="font-size:14px;font-weight:600">VP Engineering</div><div style="font-size:12px;color:#6b7a93">SaaS Platform</div></div></div>
+      </div>
+      <div data-reveal data-card style="opacity:0;transform:translateY(34px);transition:all .7s .2s cubic-bezier(.22,.61,.36,1);border:1px solid rgba(255,255,255,.08);border-radius:20px;padding:28px;background:linear-gradient(165deg,rgba(255,255,255,.035),rgba(255,255,255,.01))" style-hover="border-color:rgba(52,211,153,.35);transform:translateY(-5px)">
+        <div style="color:#34d399;font-size:30px;font-family:'Space Grotesk';line-height:1">“</div>
+        <p style="font-size:15.5px;line-height:1.6;color:#dbe6f5;margin-top:6px">MDR coverage and monthly executive reporting made our audit and compliance cycle far smoother.</p>
+        <div style="display:flex;align-items:center;gap:12px;margin-top:24px"><div style="width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,#34d399,#2dd4ff)"></div><div><div style="font-size:14px;font-weight:600">Compliance Lead</div><div style="font-size:12px;color:#6b7a93">BFSI Vendor</div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FINAL CTA ================= -->
+  <section id="cta" style="position:relative;padding:40px 40px 110px">
+    <div data-reveal style="position:relative;max-width:1100px;margin:0 auto;border-radius:30px;padding:1px;background:linear-gradient(135deg,rgba(45,212,255,.6),rgba(139,108,255,.5),rgba(45,212,255,.2));overflow:hidden">
+      <div style="border-radius:29px;background:radial-gradient(120% 140% at 50% 0%,rgba(45,212,255,.12),transparent 55%),linear-gradient(160deg,#0a0e1d,#06080f);padding:72px 40px;text-align:center;position:relative;overflow:hidden">
+        <div style="position:absolute;top:-40px;left:50%;transform:translateX(-50%);width:300px;height:300px;border-radius:50%;background:radial-gradient(circle,rgba(139,108,255,.25),transparent 70%);pointer-events:none"></div>
+        <h2 style="position:relative;font-family:'Space Grotesk';font-weight:700;font-size:clamp(32px,4.4vw,60px);line-height:1.05;letter-spacing:-.02em;max-width:720px;margin:0 auto">Start with a Cyber Health Check.</h2>
+        <p style="position:relative;margin:22px auto 0;max-width:560px;font-size:16px;line-height:1.6;color:#9fb0c8">Get a practical 90-day cybersecurity roadmap — and a clear view of where your AI, cloud and data risk really sits.</p>
+        <div style="position:relative;display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:36px">
+          <a href="Contact.dc.html" style="display:flex;align-items:center;gap:9px;font-size:15px;font-weight:600;color:#05070f;background:linear-gradient(135deg,#2dd4ff,#8b6cff);padding:15px 30px;border-radius:32px;text-decoration:none;box-shadow:0 14px 40px rgba(45,212,255,.3)" style-hover="transform:translateY(-3px)" data-magnetic>Book a Cyber Risk Call →</a>
+          <a href="#solutions" style="display:flex;align-items:center;gap:9px;font-size:15px;font-weight:600;color:#eaf2ff;border:1px solid rgba(255,255,255,.16);padding:15px 30px;border-radius:32px;text-decoration:none" style-hover="border-color:rgba(45,212,255,.45)">Talk to a Security Expert</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  componentDidMount() {
+    this._t = 0;
+    this._mx = 0; this._my = 0;
+    this._heroP = 0;
+    this._raf = null;
+    this._setupResponsive();
+    this._buildMarquee();
+    this._setupCanvas();
+    this._setupReveal();
+    this._setupStickyFeatures();
+    this._setupMagnetic();
+    this._setupFabric();
+    window.addEventListener('resize', this._onResize);
+    this._loop = this._loop.bind(this);
+    this._raf = requestAnimationFrame(this._loop);
+  }
+  componentWillUnmount() {
+    cancelAnimationFrame(this._raf);
+    window.removeEventListener('resize', this._onResize);
+    if (this._io) this._io.disconnect();
+    if (this._fio) this._fio.disconnect();
+  }
+
+  _clamp(v, a, b){ return v < a ? a : v > b ? b : v; }
+
+  _setupResponsive(){
+    const apply = () => {
+      const w = window.innerWidth;
+      const nl = document.querySelector('[data-navlinks]');
+      if (nl) nl.style.display = w > 1140 ? 'flex' : 'none';
+      const cta = document.querySelector('[data-navcta]');
+      if (cta) cta.style.display = w > 560 ? 'flex' : 'none';
+      const burger = document.querySelector('[data-burger]');
+      if (burger) burger.style.display = w > 1140 ? 'none' : 'flex';
+      const set = (sel, cols) => { const e = document.querySelector(sel); if(e) e.style.gridTemplateColumns = cols; };
+      if (w > 860){
+        set('[data-grid2]', '1.05fr 1fr');
+        set('[data-grid3]', 'repeat(3,1fr)');
+        set('[data-grid4]', 'repeat(3,1fr)');
+        set('[data-grid2sticky]', '1fr 1fr');
+        set('[data-statgrid]', 'repeat(4,1fr)');
+        set('[data-footgrid]', '1.2fr 2fr');
+        set('[data-footcols]', 'repeat(4,1fr)');
+      } else {
+        set('[data-grid2]', '1fr');
+        set('[data-grid3]', w > 560 ? 'repeat(2,1fr)' : '1fr');
+        set('[data-grid4]', w > 560 ? 'repeat(2,1fr)' : '1fr');
+        set('[data-grid2sticky]', '1fr');
+        set('[data-statgrid]', 'repeat(2,1fr)');
+        set('[data-footgrid]', '1fr');
+        set('[data-footcols]', 'repeat(2,1fr)');
+      }
+      // hide sticky-visual column on mobile (it would overlap)
+      const sv = document.querySelector('[data-stickyvisual]');
+      if (sv) sv.style.display = w > 860 ? 'flex' : 'none';
+    };
+    this._applyResponsive = apply;
+    apply();
+  }
+
+  _buildMarquee(){
+    const items = ['ISO 27001','DPDP','OWASP Top 10','MITRE ATT&CK','NIST CSF','AWS','Azure','GCP','SIEM / SOC','Kubernetes'];
+    const html = items.map(t => `<span style="font-family:'Space Grotesk';font-size:17px;font-weight:500;color:#cfe0f5">${t}</span>`).join('');
+    document.querySelectorAll('[data-mq]').forEach(el => { el.innerHTML = html; });
+  }
+
+  _setupCanvas(){
+    const cv = document.getElementById('omx-canvas');
+    if (!cv) return;
+    this._cv = cv;
+    this._ctx = cv.getContext('2d');
+    this._onResize = () => {
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      cv.width = window.innerWidth * dpr;
+      cv.height = window.innerHeight * dpr;
+      this._dpr = dpr;
+      if (this._applyResponsive) this._applyResponsive();
+    };
+    this._onResize();
+    // generate floating nodes within a long depth box
+    const nodes = [];
+    const DEPTH = 4600;
+    const N = 130;
+    for (let i = 0; i < N; i++){
+      nodes.push({
+        x: (Math.random()*2-1) * 1050,
+        y: (Math.random()*2-1) * 520 - 80,
+        z: Math.random() * DEPTH,
+        s: 1.1 + Math.random()*2.2,
+        hue: Math.random(),
+        hub: Math.random() > 0.82,
+        ph: Math.random()*Math.PI*2
+      });
+    }
+    nodes.sort((a,b)=>a.z-b.z);
+    // edges between depth-adjacent nodes that are spatially close
+    const edges = [];
+    for (let i = 0; i < nodes.length; i++){
+      for (let j = i+1; j < Math.min(i+5, nodes.length); j++){
+        const dz = nodes[j].z - nodes[i].z;
+        const dx = nodes[j].x - nodes[i].x;
+        const dy = nodes[j].y - nodes[i].y;
+        if (dz < 520 && Math.abs(dx) < 620 && Math.abs(dy) < 460){ edges.push([i,j]); }
+      }
+    }
+    this._nodes = nodes;
+    this._edges = edges;
+    this._DEPTH = DEPTH;
+    const hero = document.getElementById('omx-hero');
+    if (hero){
+      hero.addEventListener('mousemove', (e) => {
+        this._mx = (e.clientX / window.innerWidth) * 2 - 1;
+        this._my = (e.clientY / window.innerHeight) * 2 - 1;
+      });
+    }
+  }
+
+  _drawCanvas(p){
+    const ctx = this._ctx, cv = this._cv;
+    if (!ctx) return;
+    const W = cv.width, H = cv.height, dpr = this._dpr || 1;
+    const t = this._t;
+    // background gradient
+    const g = ctx.createLinearGradient(0,0,0,H);
+    g.addColorStop(0, '#070b18');
+    g.addColorStop(0.55, '#060912');
+    g.addColorStop(1, '#04060e');
+    ctx.fillStyle = g;
+    ctx.fillRect(0,0,W,H);
+
+    const cx = W/2 + this._mx * 26 * dpr;
+    const cy = H*0.54 + this._my * 20 * dpr;
+    const focal = 560 * dpr;
+    const camZ = p * (this._DEPTH - 1500) + Math.sin(t*0.3)*8;
+    const angle = t*0.02 + p*0.5;
+    const ca = Math.cos(angle), sa = Math.sin(angle);
+
+    const project = (x, y, z) => {
+      const zr = z - camZ;
+      if (zr < 40 || zr > 2700) return null;
+      // gentle rotation around camera axis
+      const rx = x*ca - y*sa*0.12;
+      const ry = y*ca + x*sa*0.12;
+      const sc = focal / zr;
+      return { px: cx + rx*sc, py: cy + ry*sc, sc, zr };
+    };
+
+    // ---- floor grid (perspective) ----
+    const floorY = 360;
+    ctx.lineWidth = 1 * dpr;
+    const gridStart = Math.floor(camZ/240)*240;
+    for (let k = 0; k < 22; k++){
+      const z0 = gridStart + k*240;
+      const zr = z0 - camZ;
+      if (zr < 60 || zr > 2600) continue;
+      const sc = focal / zr;
+      const y = cy + floorY*sc;
+      const alpha = this._clamp((2600 - zr)/2600, 0, 1) * 0.28;
+      ctx.strokeStyle = `rgba(45,212,255,${alpha})`;
+      ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(W, y); ctx.stroke();
+    }
+    // vertical depth lines of floor
+    for (let vx = -1200; vx <= 1200; vx += 240){
+      ctx.beginPath();
+      let started = false;
+      for (let k = 0; k <= 22; k++){
+        const z0 = gridStart + k*240;
+        const zr = z0 - camZ;
+        if (zr < 60 || zr > 2600){ started = false; continue; }
+        const sc = focal/zr;
+        const x = cx + vx*sc;
+        const y = cy + floorY*sc;
+        if (!started){ ctx.moveTo(x,y); started = true; } else ctx.lineTo(x,y);
+      }
+      ctx.strokeStyle = 'rgba(80,120,200,0.10)';
+      ctx.stroke();
+    }
+
+    // ---- edges ----
+    ctx.globalCompositeOperation = 'lighter';
+    for (let e = 0; e < this._edges.length; e++){
+      const a = this._nodes[this._edges[e][0]], b = this._nodes[this._edges[e][1]];
+      const pa = project(a.x, a.y, a.z), pb = project(b.x, b.y, b.z);
+      if (!pa || !pb) continue;
+      const al = Math.min((2700-pa.zr)/2700, (2700-pb.zr)/2700) * 0.5;
+      ctx.strokeStyle = `rgba(60,180,240,${al*0.5})`;
+      ctx.lineWidth = 1 * dpr;
+      ctx.beginPath(); ctx.moveTo(pa.px, pa.py); ctx.lineTo(pb.px, pb.py); ctx.stroke();
+    }
+
+    // ---- nodes ----
+    for (let i = 0; i < this._nodes.length; i++){
+      const n = this._nodes[i];
+      const pr = project(n.x, n.y, n.z);
+      if (!pr) continue;
+      const fade = this._clamp((2700 - pr.zr)/2700, 0, 1) * this._clamp((pr.zr-40)/260, 0, 1);
+      const pulse = 0.6 + 0.4*Math.sin(t*2 + n.ph);
+      const r = Math.max(0.6, n.s * pr.sc * (n.hub ? 2.2 : 1.2)) * dpr;
+      const cyan = n.hue < 0.5;
+      const col = cyan ? '45,212,255' : '139,108,255';
+      // glow
+      const gr = ctx.createRadialGradient(pr.px, pr.py, 0, pr.px, pr.py, r*5);
+      gr.addColorStop(0, `rgba(${col},${0.9*fade*pulse})`);
+      gr.addColorStop(1, `rgba(${col},0)`);
+      ctx.fillStyle = gr;
+      ctx.beginPath(); ctx.arc(pr.px, pr.py, r*5, 0, Math.PI*2); ctx.fill();
+      // core
+      ctx.fillStyle = `rgba(${cyan?'200,245,255':'210,200,255'},${fade})`;
+      ctx.beginPath(); ctx.arc(pr.px, pr.py, r, 0, Math.PI*2); ctx.fill();
+    }
+    ctx.globalCompositeOperation = 'source-over';
+  }
+
+  _vis(p, start, end, f){
+    let o;
+    if (p < start) o = (p - (start - f)) / f;
+    else if (p > end) o = 1 - (p - end) / f;
+    else o = 1;
+    return this._clamp(o, 0, 1);
+  }
+
+  _updateChapters(p){
+    const set = (id, o, dir) => {
+      const el = document.getElementById(id);
+      if (!el) return;
+      el.style.opacity = o;
+      const ty = (1 - o) * 26 * (dir || 1);
+      el.style.transform = `translateY(${ty}px)`;
+      el.style.pointerEvents = o > 0.5 ? 'auto' : 'none';
+    };
+    set('omx-ch0', this._vis(p, 0, 0.24, 0.12), -1);
+    set('omx-ch1', this._vis(p, 0.40, 0.60, 0.10), 1);
+    set('omx-ch2', this._vis(p, 0.76, 1.01, 0.10), 1);
+    const hint = document.getElementById('omx-scrollhint');
+    if (hint) hint.style.opacity = this._clamp(1 - p*6, 0, 1);
+  }
+
+  _setupReveal(){
+    const els = Array.from(document.querySelectorAll('[data-reveal]'));
+    els.forEach(el => {
+      if (!el.style.transition){
+        el.style.opacity = '0';
+        el.style.transform = 'translateY(40px)';
+        el.style.transition = 'opacity .9s cubic-bezier(.22,.61,.36,1),transform .9s cubic-bezier(.22,.61,.36,1)';
+      }
+    });
+    this._io = new IntersectionObserver((entries) => {
+      entries.forEach(en => {
+        if (en.isIntersecting){
+          en.target.style.opacity = '1';
+          en.target.style.transform = 'none';
+          if (en.target.hasAttribute('data-count')) this._countUp(en.target);
+          this._io.unobserve(en.target);
+        }
+      });
+    }, { threshold: 0.18, rootMargin: '0px 0px -8% 0px' });
+    els.forEach(el => this._io.observe(el));
+    // safety fallback
+    setTimeout(() => { els.forEach(el => { el.style.opacity = '1'; el.style.transform = 'none'; }); }, 4500);
+  }
+
+  _countUp(el){
+    const raw = el.getAttribute('data-count');
+    const target = parseInt(raw, 10);
+    if (isNaN(target)) return;
+    const suffix = el.textContent.replace(/[0-9]/g, '').trim();
+    const txt = el.textContent;
+    const dur = 1100; const t0 = performance.now();
+    const tick = (now) => {
+      const k = this._clamp((now - t0)/dur, 0, 1);
+      const eased = 1 - Math.pow(1-k, 3);
+      const val = Math.round(target * eased);
+      el.textContent = txt.replace(String(target), String(val));
+      if (k < 1) requestAnimationFrame(tick); else el.textContent = txt;
+    };
+    requestAnimationFrame(tick);
+  }
+
+  _setupStickyFeatures(){
+    const blocks = Array.from(document.querySelectorAll('[data-feat]'));
+    const visuals = Array.from(document.querySelectorAll('[data-fv]'));
+    if (!blocks.length) return;
+    const activate = (idx) => {
+      visuals.forEach(v => {
+        const vi = parseInt(v.getAttribute('data-fv'), 10);
+        const on = vi === idx;
+        v.style.opacity = on ? '1' : '0';
+        v.style.transform = on ? 'translateY(0) scale(1)' : 'translateY(14px) scale(.98)';
+      });
+    };
+    activate(0);
+    this._fio = new IntersectionObserver((entries) => {
+      entries.forEach(en => {
+        if (en.isIntersecting){
+          activate(parseInt(en.target.getAttribute('data-feat'), 10));
+        }
+      });
+    }, { threshold: 0.5, rootMargin: '-25% 0px -25% 0px' });
+    blocks.forEach(b => this._fio.observe(b));
+  }
+
+  _setupMagnetic(){
+    this._magnets = Array.from(document.querySelectorAll('[data-magnetic]'));
+    this._magnets.forEach(m => {
+      m.style.transition = 'transform .25s cubic-bezier(.22,.61,.36,1),box-shadow .3s';
+      m.addEventListener('mousemove', (e) => {
+        const r = m.getBoundingClientRect();
+        const dx = (e.clientX - (r.left + r.width/2)) / r.width;
+        const dy = (e.clientY - (r.top + r.height/2)) / r.height;
+        m.style.transform = `translate(${dx*10}px,${dy*8 - 2}px)`;
+      });
+      m.addEventListener('mouseleave', () => { m.style.transform = 'translateY(0)'; });
+    });
+  }
+
+  _setupFabric(){
+    const cv = document.getElementById('omx-fabric');
+    if (!cv) return;
+    this._fcv = cv; this._fctx = cv.getContext('2d');
+    this._fnodes = [
+      {x:.19,y:.22,c:'45,212,255'},
+      {x:.81,y:.22,c:'139,108,255'},
+      {x:.19,y:.82,c:'52,211,153'},
+      {x:.81,y:.82,c:'45,212,255'}
+    ];
+    this._fhub = {x:.5,y:.5};
+    this._fparts = [];
+    this._flast = 0;
+    this._fsize = () => {
+      const r = cv.getBoundingClientRect();
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      cv.width = Math.max(2, Math.round(r.width * dpr));
+      cv.height = Math.max(2, Math.round(r.height * dpr));
+      this._fdpr = dpr;
+    };
+    this._fsize();
+  }
+
+  _drawFabric(){
+    const ctx = this._fctx, cv = this._fcv;
+    if (!ctx) return;
+    const r = cv.getBoundingClientRect();
+    if (r.width < 4) return;
+    const dpr = this._fdpr || 1;
+    if (Math.abs(cv.width - r.width*dpr) > 2 || Math.abs(cv.height - r.height*dpr) > 2) this._fsize();
+    const W = cv.width, H = cv.height, t = this._t;
+    ctx.clearRect(0,0,W,H);
+    const hub = {x:this._fhub.x*W, y:this._fhub.y*H};
+    // rotating radar sweep
+    for (let i=0;i<2;i++){
+      const a = t*0.6 + i*Math.PI;
+      const ex = hub.x + Math.cos(a)*W*0.55, ey = hub.y + Math.sin(a)*H*0.55;
+      const grad = ctx.createLinearGradient(hub.x,hub.y,ex,ey);
+      grad.addColorStop(0,'rgba(45,212,255,0.12)');
+      grad.addColorStop(1,'rgba(45,212,255,0)');
+      ctx.strokeStyle = grad; ctx.lineWidth = 22*dpr;
+      ctx.beginPath(); ctx.moveTo(hub.x,hub.y); ctx.lineTo(ex,ey); ctx.stroke();
+    }
+    // faint connection lines
+    ctx.lineWidth = 1*dpr; ctx.strokeStyle = 'rgba(120,160,220,0.14)';
+    this._fnodes.forEach(n => { ctx.beginPath(); ctx.moveTo(n.x*W,n.y*H); ctx.lineTo(hub.x,hub.y); ctx.stroke(); });
+    // emit packets
+    if (t - this._flast > 0.16){ this._flast = t; this._fnodes.forEach((n,idx)=>{ this._fparts.push({n:idx, t:0, sp:0.55+Math.random()*0.5}); }); }
+    ctx.globalCompositeOperation = 'lighter';
+    this._fparts = this._fparts.filter(p => p.t < 1);
+    this._fparts.forEach(p => {
+      p.t += 0.016 * p.sp;
+      const n = this._fnodes[p.n];
+      const ease = p.t*p.t*(3-2*p.t);
+      const x = (n.x + (this._fhub.x - n.x)*ease) * W;
+      const y = (n.y + (this._fhub.y - n.y)*ease) * H;
+      const rr = 2.4*dpr*(1 - p.t*0.25);
+      const g = ctx.createRadialGradient(x,y,0,x,y,rr*4);
+      g.addColorStop(0, `rgba(${n.c},0.9)`); g.addColorStop(1, `rgba(${n.c},0)`);
+      ctx.fillStyle = g; ctx.beginPath(); ctx.arc(x,y,rr*4,0,7); ctx.fill();
+      ctx.fillStyle = 'rgba(224,246,255,0.92)'; ctx.beginPath(); ctx.arc(x,y,rr,0,7); ctx.fill();
+    });
+    // source node glows
+    this._fnodes.forEach(n => {
+      const x=n.x*W, y=n.y*H, pr=0.6+0.4*Math.sin(t*2+n.x*6);
+      const g=ctx.createRadialGradient(x,y,0,x,y,9*dpr);
+      g.addColorStop(0,`rgba(${n.c},${0.5*pr})`); g.addColorStop(1,`rgba(${n.c},0)`);
+      ctx.fillStyle=g; ctx.beginPath(); ctx.arc(x,y,9*dpr,0,7); ctx.fill();
+    });
+    ctx.globalCompositeOperation = 'source-over';
+  }
+
+  _loop(){
+    this._t += 0.016;
+    this._drawFabric();
+    // hero progress
+    const hero = document.getElementById('omx-hero');
+    if (hero){
+      const r = hero.getBoundingClientRect();
+      const denom = r.height - window.innerHeight;
+      const p = this._clamp(-r.top / (denom || 1), 0, 1);
+      this._heroP = p;
+      // only draw when hero is on screen
+      if (r.bottom > 0 && r.top < window.innerHeight){
+        this._drawCanvas(p);
+      }
+      this._updateChapters(p);
+    }
+    // global progress bar
+    const prog = document.getElementById('omx-prog');
+    if (prog){
+      const doc = document.documentElement;
+      const gp = this._clamp(window.scrollY / ((doc.scrollHeight - window.innerHeight) || 1), 0, 1);
+      prog.style.transform = `scaleX(${gp})`;
+    }
+    // nav condense
+    if (this._nav){
+      if (window.scrollY > 40){ this._nav.style.background = 'rgba(6,9,18,.82)'; this._nav.style.padding = '12px 40px'; }
+      else { this._nav.style.background = 'rgba(6,9,18,.55)'; this._nav.style.padding = '18px 40px'; }
+    }
+    this._raf = requestAnimationFrame(this._loop);
+  }
+
+  renderVals(){ return {}; }
+}
+</script>
+</body>
+</html>

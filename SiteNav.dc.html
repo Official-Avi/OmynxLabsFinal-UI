@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<nav id="omx-nav" style="position:fixed;top:0;left:0;right:0;z-index:110;display:flex;align-items:center;justify-content:space-between;padding:18px 40px;backdrop-filter:blur(14px);background:rgba(6,9,18,.78);border-bottom:1px solid rgba(255,255,255,.06);transition:background .4s,padding .4s">
+  <a href="Omynx Labs copy.dc.html" style="position:relative;display:block;width:176px;height:44px;flex:none;text-decoration:none">
+    <img src="assets/omynx-cyan.png" alt="Omynx Labs" style="position:absolute;inset:0;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 0 9px rgba(45,212,255,.4))">
+    <span style="position:absolute;left:33.2%;top:8%;font-family:'Poppins',sans-serif;font-weight:600;font-size:25px;line-height:1;color:#fff;letter-spacing:-.012em;text-shadow:0 0 14px rgba(140,200,255,.25)">Omynx</span>
+  </a>
+  <div style="display:none;align-items:center;gap:3px;font-size:15px;color:#e8eefb" data-navlinks>
+    <a href="Omynx Labs copy.dc.html" data-nav="Home" style="font-weight:500;color:#e8eefb;text-decoration:none;padding:9px 13px;border-radius:10px" style-hover="color:#fff;background:rgba(255,255,255,.06)" data-navlink>Home</a>
+
+    <div data-dd style="position:relative">
+      <a href="Services.dc.html" data-nav="Services" data-ddbtn style="display:flex;align-items:center;gap:7px;font-family:'Inter';font-weight:500;font-size:15px;color:#e8eefb;text-decoration:none;cursor:pointer;padding:9px 13px;border-radius:10px" style-hover="color:#fff;background:rgba(255,255,255,.06)">Services<span data-ddcar style="font-size:10px;color:#7fe8ff;transition:transform .25s">▾</span></a>
+      <div data-ddpanel style="position:absolute;top:calc(100% + 12px);left:50%;transform:translateX(-50%) translateY(8px);width:720px;opacity:0;visibility:hidden;transition:opacity .26s,transform .26s;padding-top:6px">
+        <div style="border-radius:18px;padding:1px;background:linear-gradient(135deg,rgba(45,212,255,.45),rgba(139,108,255,.3),rgba(255,255,255,.05))">
+          <div style="border-radius:17px;background:linear-gradient(160deg,#0b1322,#070a14);padding:18px 18px 8px;box-shadow:0 34px 80px rgba(0,0,0,.6)">
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:2px 16px">
+              <a href="Services.dc.html#virtual-ciso" style="display:flex;align-items:center;gap:14px;text-decoration:none;padding:11px 12px;border-radius:13px;transition:background .2s" style-hover="background:rgba(45,212,255,.07)"><span style="width:42px;height:42px;flex:none;border-radius:12px;background:rgba(255,255,255,.025);border:1px solid rgba(255,255,255,.09);display:flex;align-items:center;justify-content:center;color:#9fd8ff"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 2.6v5.2c0 4.3-3 6.8-7 8.2-4-1.4-7-3.9-7-8.2V5.6L12 3z"/></svg></span><span style="font-size:15.5px;color:#eaf2ff;font-weight:500">Virtual CISO</span></a>
+              <a href="Services.dc.html#grc" style="display:flex;align-items:center;gap:14px;text-decoration:none;padding:11px 12px;border-radius:13px;transition:background .2s" style-hover="background:rgba(45,212,255,.07)"><span style="width:42px;height:42px;flex:none;border-radius:12px;background:rgba(255,255,255,.025);border:1px solid rgba(255,255,255,.09);display:flex;align-items:center;justify-content:center;color:#b9a6ff"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9.5 14l1.8 1.8L15 12"/></svg></span><span style="font-size:15.5px;color:#eaf2ff;font-weight:500">GRC Advisory</span></a>
+              <a href="Services.dc.html#vapt" style="display:flex;align-items:center;gap:14px;text-decoration:none;padding:11px 12px;border-radius:13px;transition:background .2s" style-hover="background:rgba(45,212,255,.07)"><span style="width:42px;height:42px;flex:none;border-radius:12px;background:rgba(255,255,255,.025);border:1px solid rgba(255,255,255,.09);display:flex;align-items:center;justify-content:center;color:#ffd27f"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"/><path d="M20.5 20.5l-4-4"/></svg></span><span style="font-size:15.5px;color:#eaf2ff;font-weight:500">VAPT</span></a>
+              <a href="Services.dc.html#cloud-security" style="display:flex;align-items:center;gap:14px;text-decoration:none;padding:11px 12px;border-radius:13px;transition:background .2s" style-hover="background:rgba(45,212,255,.07)"><span style="width:42px;height:42px;flex:none;border-radius:12px;background:rgba(255,255,255,.025);border:1px solid rgba(255,255,255,.09);display:flex;align-items:center;justify-content:center;color:#9fd8ff"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M17 18a4 4 0 0 0 .4-8 6 6 0 0 0-11.5 1.6A3.6 3.6 0 0 0 6.5 18z"/></svg></span><span style="font-size:15.5px;color:#eaf2ff;font-weight:500">Cloud Security</span></a>
+              <a href="Services.dc.html#ai-security" style="display:flex;align-items:center;gap:14px;text-decoration:none;padding:11px 12px;border-radius:13px;transition:background .2s" style-hover="background:rgba(139,108,255,.1)"><span style="width:42px;height:42px;flex:none;border-radius:12px;background:rgba(255,255,255,.025);border:1px solid rgba(255,255,255,.09);display:flex;align-items:center;justify-content:center;color:#7fe8ff"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="6.5" y="6.5" width="11" height="11" rx="2"/><rect x="10" y="10" width="4" height="4" rx="1"/><path d="M9.5 2.5v3M14.5 2.5v3M9.5 18.5v3M14.5 18.5v3M2.5 9.5h3M2.5 14.5h3M18.5 9.5h3M18.5 14.5h3"/></svg></span><span style="font-size:15.5px;color:#eaf2ff;font-weight:500">AI Security</span></a>
+              <a href="Services.dc.html#mdr" style="display:flex;align-items:center;gap:14px;text-decoration:none;padding:11px 12px;border-radius:13px;transition:background .2s" style-hover="background:rgba(45,212,255,.07)"><span style="width:42px;height:42px;flex:none;border-radius:12px;background:rgba(255,255,255,.025);border:1px solid rgba(255,255,255,.09);display:flex;align-items:center;justify-content:center;color:#6ee7b7"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h3.5l2.5-7 4 14 2.5-7H21"/></svg></span><span style="font-size:15.5px;color:#eaf2ff;font-weight:500">MDR</span></a>
+              <a href="Services.dc.html#siem-soc" style="display:flex;align-items:center;gap:14px;text-decoration:none;padding:11px 12px;border-radius:13px;transition:background .2s" style-hover="background:rgba(45,212,255,.07)"><span style="width:42px;height:42px;flex:none;border-radius:12px;background:rgba(255,255,255,.025);border:1px solid rgba(255,255,255,.09);display:flex;align-items:center;justify-content:center;color:#b9a6ff"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4.5" width="17" height="6" rx="1.5"/><rect x="3.5" y="13.5" width="17" height="6" rx="1.5"/><path d="M7 7.5h.01M7 16.5h.01"/></svg></span><span style="font-size:15.5px;color:#eaf2ff;font-weight:500">SIEM / SOC</span></a>
+              <a href="Services.dc.html#data-security" style="display:flex;align-items:center;gap:14px;text-decoration:none;padding:11px 12px;border-radius:13px;transition:background .2s" style-hover="background:rgba(45,212,255,.07)"><span style="width:42px;height:42px;flex:none;border-radius:12px;background:rgba(255,255,255,.025);border:1px solid rgba(255,255,255,.09);display:flex;align-items:center;justify-content:center;color:#ff8a9b"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 2.6v5.2c0 4.3-3 6.8-7 8.2-4-1.4-7-3.9-7-8.2V5.6L12 3z"/><path d="M9.5 12l1.8 1.8L15 10"/></svg></span><span style="font-size:15.5px;color:#eaf2ff;font-weight:500">Data Security</span></a>
+              <a href="Services.dc.html#ransomware" style="display:flex;align-items:center;gap:14px;text-decoration:none;padding:11px 12px;border-radius:13px;transition:background .2s" style-hover="background:rgba(45,212,255,.07)"><span style="width:42px;height:42px;flex:none;border-radius:12px;background:rgba(255,255,255,.025);border:1px solid rgba(255,255,255,.09);display:flex;align-items:center;justify-content:center;color:#ffd27f"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 2.6v5.2c0 4.3-3 6.8-7 8.2-4-1.4-7-3.9-7-8.2V5.6L12 3z"/><path d="M12 8.5v3.5M12 14.5h.01"/></svg></span><span style="font-size:15.5px;color:#eaf2ff;font-weight:500">Ransomware Readiness</span></a>
+              <a href="Services.dc.html#attack-surface" style="display:flex;align-items:center;gap:14px;text-decoration:none;padding:11px 12px;border-radius:13px;transition:background .2s" style-hover="background:rgba(45,212,255,.07)"><span style="width:42px;height:42px;flex:none;border-radius:12px;background:rgba(255,255,255,.025);border:1px solid rgba(255,255,255,.09);display:flex;align-items:center;justify-content:center;color:#7fe8ff"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="7.5"/><circle cx="12" cy="12" r="3.5"/></svg></span><span style="font-size:15.5px;color:#eaf2ff;font-weight:500">Attack Surface Management</span></a>
+            </div>
+            <div style="display:flex;align-items:center;justify-content:space-between;margin-top:8px;padding:16px 12px 6px;border-top:1px solid rgba(255,255,255,.07)">
+              <span style="font-size:13.5px;color:#7c8aa3">Need a custom security assessment?</span>
+              <a href="Contact.dc.html" style="font-size:13.5px;font-weight:600;color:#2dd4ff;text-decoration:none">Talk to us →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div data-dd style="position:relative">
+      <a href="Products.dc.html" data-nav="Products" data-ddbtn style="display:flex;align-items:center;gap:7px;font-family:'Inter';font-weight:500;font-size:15px;color:#e8eefb;text-decoration:none;cursor:pointer;padding:9px 13px;border-radius:10px" style-hover="color:#fff;background:rgba(255,255,255,.06)">Products<span data-ddcar style="font-size:10px;color:#7fe8ff;transition:transform .25s">▾</span></a>
+      <div data-ddpanel style="position:absolute;top:calc(100% + 12px);left:50%;transform:translateX(-50%) translateY(8px);width:380px;opacity:0;visibility:hidden;transition:opacity .26s,transform .26s;padding-top:6px">
+        <div style="border-radius:18px;padding:1px;background:linear-gradient(135deg,rgba(139,108,255,.45),rgba(45,212,255,.3),rgba(255,255,255,.05))">
+          <div style="border-radius:17px;background:linear-gradient(160deg,#0d1226,#080b18);padding:14px;display:flex;flex-direction:column;gap:2px;box-shadow:0 34px 80px rgba(0,0,0,.6)">
+            <a href="Products.dc.html#sentinel-ai" style="display:flex;align-items:center;gap:14px;text-decoration:none;padding:12px;border-radius:13px;transition:background .2s" style-hover="background:rgba(139,108,255,.1)"><span style="width:42px;height:42px;flex:none;border-radius:12px;background:rgba(255,255,255,.025);border:1px solid rgba(255,255,255,.09);display:flex;align-items:center;justify-content:center;color:#7fe8ff"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="6.5" y="6.5" width="11" height="11" rx="2"/><rect x="10" y="10" width="4" height="4" rx="1"/><path d="M9.5 2.5v3M14.5 2.5v3M9.5 18.5v3M14.5 18.5v3M2.5 9.5h3M2.5 14.5h3M18.5 9.5h3M18.5 14.5h3"/></svg></span><span style="display:flex;flex-direction:column;gap:2px"><span style="font-size:15.5px;color:#eaf2ff;font-weight:500">Sentinel-AI</span><span style="font-size:13px;color:#7c8aa3">AI runtime governance</span></span></a>
+            <a href="Products.dc.html#cloud" style="display:flex;align-items:center;gap:14px;text-decoration:none;padding:12px;border-radius:13px;transition:background .2s" style-hover="background:rgba(45,212,255,.07)"><span style="width:42px;height:42px;flex:none;border-radius:12px;background:rgba(255,255,255,.025);border:1px solid rgba(255,255,255,.09);display:flex;align-items:center;justify-content:center;color:#9fd8ff"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M17 18a4 4 0 0 0 .4-8 6 6 0 0 0-11.5 1.6A3.6 3.6 0 0 0 6.5 18z"/></svg></span><span style="display:flex;flex-direction:column;gap:2px"><span style="font-size:15.5px;color:#eaf2ff;font-weight:500">Cloud Security</span><span style="font-size:13px;color:#7c8aa3">AWS · Azure · GCP posture</span></span></a>
+            <a href="Products.dc.html#ai-soc" style="display:flex;align-items:center;gap:14px;text-decoration:none;padding:12px;border-radius:13px;transition:background .2s" style-hover="background:rgba(45,212,255,.07)"><span style="width:42px;height:42px;flex:none;border-radius:12px;background:rgba(255,255,255,.025);border:1px solid rgba(255,255,255,.09);display:flex;align-items:center;justify-content:center;color:#6ee7b7"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h3.5l2.5-7 4 14 2.5-7H21"/></svg></span><span style="display:flex;flex-direction:column;gap:2px"><span style="font-size:15.5px;color:#eaf2ff;font-weight:500">AI SOC Tool</span><span style="font-size:13px;color:#7c8aa3">AI-assisted alert triage</span></span></a>
+            <a href="Products.dc.html#mdr" style="display:flex;align-items:center;gap:14px;text-decoration:none;padding:12px;border-radius:13px;transition:background .2s" style-hover="background:rgba(45,212,255,.07)"><span style="width:42px;height:42px;flex:none;border-radius:12px;background:rgba(255,255,255,.025);border:1px solid rgba(255,255,255,.09);display:flex;align-items:center;justify-content:center;color:#b9a6ff"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4.5" width="17" height="6" rx="1.5"/><rect x="3.5" y="13.5" width="17" height="6" rx="1.5"/><path d="M7 7.5h.01M7 16.5h.01"/></svg></span><span style="display:flex;flex-direction:column;gap:2px"><span style="font-size:15.5px;color:#eaf2ff;font-weight:500">MDR Platform</span><span style="font-size:13px;color:#7c8aa3">Continuous monitoring</span></span></a>
+            <a href="Products.dc.html#grc" style="display:flex;align-items:center;gap:14px;text-decoration:none;padding:12px;border-radius:13px;transition:background .2s" style-hover="background:rgba(45,212,255,.07)"><span style="width:42px;height:42px;flex:none;border-radius:12px;background:rgba(255,255,255,.025);border:1px solid rgba(255,255,255,.09);display:flex;align-items:center;justify-content:center;color:#ffd27f"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9.5 14l1.8 1.8L15 12"/></svg></span><span style="display:flex;flex-direction:column;gap:2px"><span style="font-size:15.5px;color:#eaf2ff;font-weight:500">GRC Products</span><span style="font-size:13px;color:#7c8aa3">Compliance & audit tracker</span></span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <a href="Industries.dc.html" data-nav="Industries" style="font-weight:500;color:#e8eefb;text-decoration:none;padding:9px 13px;border-radius:10px" style-hover="color:#fff;background:rgba(255,255,255,.06)" data-navlink>Industries</a>
+    <a href="Founders.dc.html" data-nav="Founders" style="font-weight:500;color:#e8eefb;text-decoration:none;padding:9px 13px;border-radius:10px" style-hover="color:#fff;background:rgba(255,255,255,.06)" data-navlink>Founders</a>
+
+    <div data-dd style="position:relative">
+      <a href="Resources.dc.html" data-nav="Resources" data-ddbtn style="display:flex;align-items:center;gap:7px;font-family:'Inter';font-weight:500;font-size:15px;color:#e8eefb;text-decoration:none;cursor:pointer;padding:9px 13px;border-radius:10px" style-hover="color:#fff;background:rgba(255,255,255,.06)">Resources<span data-ddcar style="font-size:10px;color:#7fe8ff;transition:transform .25s">▾</span></a>
+      <div data-ddpanel style="position:absolute;top:calc(100% + 12px);left:50%;transform:translateX(-50%) translateY(8px);width:240px;opacity:0;visibility:hidden;transition:opacity .26s,transform .26s;padding-top:6px">
+        <div style="border-radius:18px;padding:1px;background:linear-gradient(135deg,rgba(45,212,255,.4),rgba(139,108,255,.28),rgba(255,255,255,.05))">
+          <div style="border-radius:17px;background:linear-gradient(165deg,#0b1120,#070b16);padding:12px;display:flex;flex-direction:column;gap:2px;box-shadow:0 34px 80px rgba(0,0,0,.6)">
+            <a href="Resources.dc.html#blogs" style="text-decoration:none;padding:10px 12px;border-radius:10px;font-size:14px;color:#eaf2ff;transition:background .2s" style-hover="background:rgba(45,212,255,.08);color:#7fe8ff">Blogs</a>
+            <a href="Resources.dc.html#newsletter" style="text-decoration:none;padding:10px 12px;border-radius:10px;font-size:14px;color:#eaf2ff;transition:background .2s" style-hover="background:rgba(45,212,255,.08);color:#7fe8ff">Newsletter</a>
+            <a href="Resources.dc.html#case-studies" style="text-decoration:none;padding:10px 12px;border-radius:10px;font-size:14px;color:#eaf2ff;transition:background .2s" style-hover="background:rgba(45,212,255,.08);color:#7fe8ff">Case Studies</a>
+            <a href="Resources.dc.html#capability" style="text-decoration:none;padding:10px 12px;border-radius:10px;font-size:14px;color:#eaf2ff;transition:background .2s" style-hover="background:rgba(45,212,255,.08);color:#7fe8ff">Capability Note</a>
+            <a href="Resources.dc.html#book" style="text-decoration:none;padding:10px 12px;border-radius:10px;font-size:14px;color:#eaf2ff;transition:background .2s" style-hover="background:rgba(45,212,255,.08);color:#7fe8ff">AI Security Book</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <a href="About.dc.html" data-nav="About" style="font-weight:500;color:#e8eefb;text-decoration:none;padding:9px 13px;border-radius:10px" style-hover="color:#fff;background:rgba(255,255,255,.06)" data-navlink>About</a>
+    <a href="Contact.dc.html" data-nav="Contact" style="font-weight:500;color:#e8eefb;text-decoration:none;padding:9px 13px;border-radius:10px" style-hover="color:#fff;background:rgba(255,255,255,.06)" data-navlink>Contact</a>
+  </div>
+
+  <div style="display:flex;align-items:center;gap:12px">
+    <a href="Contact.dc.html" data-navcta style="display:none;align-items:center;gap:9px;font-size:15px;font-weight:700;color:#05070f;background:linear-gradient(135deg,#2dd4ff,#8b6cff);padding:13px 24px;border-radius:30px;text-decoration:none;white-space:nowrap;box-shadow:0 8px 26px rgba(45,212,255,.3)" style-hover="transform:translateY(-2px);box-shadow:0 12px 34px rgba(139,108,255,.45)">Book Cyber Risk Call</a>
+    <button data-burger style="display:flex;flex-direction:column;justify-content:center;gap:5px;width:42px;height:42px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:11px;cursor:pointer;padding:0 11px">
+      <span data-bl style="display:block;height:2px;width:100%;background:#eaf2ff;border-radius:2px;transition:transform .3s,opacity .3s"></span>
+      <span data-bl style="display:block;height:2px;width:100%;background:#eaf2ff;border-radius:2px;transition:transform .3s,opacity .3s"></span>
+      <span data-bl style="display:block;height:2px;width:100%;background:#eaf2ff;border-radius:2px;transition:transform .3s,opacity .3s"></span>
+    </button>
+  </div>
+
+  <div data-mobile style="position:fixed;inset:0;z-index:105;opacity:0;visibility:hidden;transition:opacity .35s;background:rgba(4,6,13,.86);backdrop-filter:blur(16px)">
+    <div data-mobilepanel style="position:absolute;top:0;right:0;bottom:0;width:min(86vw,380px);transform:translateX(100%);transition:transform .4s cubic-bezier(.5,.1,.2,1);background:linear-gradient(180deg,#0a0e1d,#06080f);border-left:1px solid rgba(255,255,255,.08);padding:96px 26px 30px;overflow-y:auto">
+      <a href="Omynx Labs copy.dc.html" data-mlink style="display:block;font-family:'Space Grotesk';font-size:20px;color:#eaf2ff;text-decoration:none;padding:13px 0;border-bottom:1px solid rgba(255,255,255,.06)">Home</a>
+      <a href="Services.dc.html" data-mlink style="display:block;font-family:'Space Grotesk';font-size:20px;color:#eaf2ff;text-decoration:none;padding:13px 0;border-bottom:1px solid rgba(255,255,255,.06)">Services</a>
+      <a href="Products.dc.html" data-mlink style="display:block;font-family:'Space Grotesk';font-size:20px;color:#eaf2ff;text-decoration:none;padding:13px 0;border-bottom:1px solid rgba(255,255,255,.06)">Products</a>
+      <a href="Industries.dc.html" data-mlink style="display:block;font-family:'Space Grotesk';font-size:20px;color:#eaf2ff;text-decoration:none;padding:13px 0;border-bottom:1px solid rgba(255,255,255,.06)">Industries</a>
+      <a href="Founders.dc.html" data-mlink style="display:block;font-family:'Space Grotesk';font-size:20px;color:#eaf2ff;text-decoration:none;padding:13px 0;border-bottom:1px solid rgba(255,255,255,.06)">Founders</a>
+      <a href="Resources.dc.html" data-mlink style="display:block;font-family:'Space Grotesk';font-size:20px;color:#eaf2ff;text-decoration:none;padding:13px 0;border-bottom:1px solid rgba(255,255,255,.06)">Resources</a>
+      <a href="About.dc.html" data-mlink style="display:block;font-family:'Space Grotesk';font-size:20px;color:#eaf2ff;text-decoration:none;padding:13px 0;border-bottom:1px solid rgba(255,255,255,.06)">About</a>
+      <a href="Contact.dc.html" data-mlink style="display:block;font-family:'Space Grotesk';font-size:20px;color:#eaf2ff;text-decoration:none;padding:13px 0;border-bottom:1px solid rgba(255,255,255,.06)">Contact</a>
+      <a href="Contact.dc.html" data-mlink style="display:flex;align-items:center;justify-content:center;gap:9px;margin-top:24px;font-size:15px;font-weight:600;color:#05070f;background:linear-gradient(135deg,#2dd4ff,#8b6cff);padding:15px;border-radius:30px;text-decoration:none">Book Cyber Risk Call →</a>
+    </div>
+  </div>
+</nav>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:1280,&quot;height&quot;:90},&quot;active&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;&quot;,&quot;tsType&quot;:&quot;string&quot;}}">
+class Component extends DCLogic {
+  componentDidMount(){
+    this._applyResponsive();
+    this._setupDropdowns();
+    this._setupMobile();
+    this._highlightActive();
+    this._onResize = () => this._applyResponsive();
+    this._onScroll = () => this._condense();
+    window.addEventListener('resize', this._onResize);
+    window.addEventListener('scroll', this._onScroll, { passive:true });
+    this._condense();
+  }
+  componentWillUnmount(){
+    window.removeEventListener('resize', this._onResize);
+    window.removeEventListener('scroll', this._onScroll);
+  }
+  _applyResponsive(){
+    const w = window.innerWidth;
+    const nl = document.querySelector('[data-navlinks]');
+    if (nl) nl.style.display = w > 1140 ? 'flex' : 'none';
+    const cta = document.querySelector('[data-navcta]');
+    if (cta) cta.style.display = w > 560 ? 'flex' : 'none';
+    const burger = document.querySelector('[data-burger]');
+    if (burger) burger.style.display = w > 1140 ? 'none' : 'flex';
+  }
+  _condense(){
+    const nav = document.getElementById('omx-nav');
+    if (!nav) return;
+    if (window.scrollY > 40){ nav.style.background = 'rgba(6,9,18,.9)'; nav.style.padding = '12px 40px'; }
+    else { nav.style.background = 'rgba(6,9,18,.78)'; nav.style.padding = '18px 40px'; }
+  }
+  _setupDropdowns(){
+    document.querySelectorAll('[data-dd]').forEach(dd => {
+      const panel = dd.querySelector('[data-ddpanel]');
+      const car = dd.querySelector('[data-ddcar]');
+      let tm = null;
+      const open = () => { clearTimeout(tm); panel.style.opacity='1'; panel.style.visibility='visible'; panel.style.transform='translateX(-50%) translateY(0)'; if(car) car.style.transform='rotate(180deg)'; };
+      const close = () => { tm = setTimeout(() => { panel.style.opacity='0'; panel.style.visibility='hidden'; panel.style.transform='translateX(-50%) translateY(8px)'; if(car) car.style.transform='rotate(0deg)'; }, 120); };
+      dd.addEventListener('mouseenter', open);
+      dd.addEventListener('mouseleave', close);
+    });
+  }
+  _setupMobile(){
+    const burger = document.querySelector('[data-burger]');
+    const overlay = document.querySelector('[data-mobile]');
+    const mpanel = document.querySelector('[data-mobilepanel]');
+    const bars = burger ? burger.querySelectorAll('[data-bl]') : [];
+    let mopen = false;
+    const setBurger = (on) => { if (bars.length<3) return; if(on){ bars[0].style.transform='translateY(7px) rotate(45deg)'; bars[1].style.opacity='0'; bars[2].style.transform='translateY(-7px) rotate(-45deg)'; } else { bars[0].style.transform='none'; bars[1].style.opacity='1'; bars[2].style.transform='none'; } };
+    const toggle = (force) => { mopen = force!==undefined?force:!mopen; if(overlay){ overlay.style.opacity=mopen?'1':'0'; overlay.style.visibility=mopen?'visible':'hidden'; } if(mpanel) mpanel.style.transform=mopen?'translateX(0)':'translateX(100%)'; setBurger(mopen); };
+    if (burger) burger.addEventListener('click', () => toggle());
+    if (overlay) overlay.addEventListener('click', (e) => { if (e.target===overlay) toggle(false); });
+  }
+  _highlightActive(){
+    const active = this.props.active;
+    if (!active) return;
+    const el = document.querySelector('[data-nav="'+active+'"]');
+    if (el){ el.style.color = '#2dd4ff'; el.style.fontWeight = '600'; }
+  }
+  renderVals(){ return {}; }
+}
+</script>
+</body>
+</html>

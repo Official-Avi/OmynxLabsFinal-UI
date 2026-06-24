@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:#05070f;color:#eaf2ff;font-family:'Inter',sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  ::selection{background:rgba(45,212,255,.25)}
+  @keyframes omx-pulse{0%,100%{opacity:.45}50%{opacity:1}}
+</style>
+</helmet>
+
+<div data-screen-label="Products" style="position:relative;width:100%;min-height:100vh;background:radial-gradient(120% 60% at 50% -5%,rgba(139,108,255,.12),transparent 55%),#05070f">
+  <dc-import name="SiteNav" active="Products" hint-size="100%,80px"></dc-import>
+
+  <section style="position:relative;max-width:1240px;margin:0 auto;padding:160px 40px 50px;text-align:center">
+    <span style="display:inline-flex;align-items:center;gap:9px;padding:8px 16px;border:1px solid rgba(139,108,255,.32);border-radius:30px;background:rgba(139,108,255,.06);font-size:12px;letter-spacing:.2em;color:#b9a6ff;margin-bottom:24px"><span style="width:6px;height:6px;border-radius:50%;background:#8b6cff;box-shadow:0 0 10px #8b6cff;animation:omx-pulse 2s infinite"></span>PRODUCTS</span>
+    <h1 style="font-family:'Space Grotesk';font-weight:700;font-size:clamp(34px,5vw,60px);line-height:1.04;letter-spacing:-.02em;max-width:920px;margin:0 auto">Product-led security platforms for <span style="background:linear-gradient(120deg,#8b6cff,#2dd4ff);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent">AI, Cloud, SOC and Governance.</span></h1>
+    <p style="margin:20px auto 0;max-width:680px;font-size:17px;line-height:1.6;color:#9fb0c8">Beyond advisory — Omynx Labs builds security products that monitor, control and secure your AI systems, cloud environments and security operations.</p>
+  </section>
+
+  <section style="position:relative;max-width:1180px;margin:0 auto;padding:20px 40px 60px;display:flex;flex-direction:column;gap:22px">
+
+    <div id="sentinel-ai" style="scroll-margin-top:110px;border-radius:24px;padding:1px;background:linear-gradient(135deg,rgba(139,108,255,.5),rgba(45,212,255,.32),rgba(255,255,255,.05))">
+      <div style="border-radius:23px;background:linear-gradient(160deg,#0d1024,#080a16);padding:34px;display:grid;grid-template-columns:1fr;gap:30px" data-prow>
+        <div>
+          <span style="font-size:12px;letter-spacing:.2em;color:#b9a6ff">AI SECURITY PRODUCT</span>
+          <h2 style="font-family:'Space Grotesk';font-weight:700;font-size:30px;margin-top:10px">Sentinel-AI</h2>
+          <p style="margin-top:12px;font-size:15px;line-height:1.65;color:#9fb0c8">AI security governance and runtime-protection platform for monitoring, controlling and securing enterprise AI systems — agents, RAG pipelines, copilots and model workflows.</p>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:22px">
+            <div style="font-size:13.5px;color:#cfe0f5"><span style="color:#8b6cff">◆</span> AI runtime governance</div>
+            <div style="font-size:13.5px;color:#cfe0f5"><span style="color:#8b6cff">◆</span> Prompt-injection detection</div>
+            <div style="font-size:13.5px;color:#cfe0f5"><span style="color:#8b6cff">◆</span> RAG security controls</div>
+            <div style="font-size:13.5px;color:#cfe0f5"><span style="color:#8b6cff">◆</span> AI policy enforcement</div>
+            <div style="font-size:13.5px;color:#cfe0f5"><span style="color:#8b6cff">◆</span> AI risk scoring & audit logs</div>
+            <div style="font-size:13.5px;color:#cfe0f5"><span style="color:#8b6cff">◆</span> Data-leakage prevention</div>
+          </div>
+          <a href="Contact.dc.html" style="margin-top:26px;display:inline-flex;align-items:center;gap:9px;font-size:14px;font-weight:600;color:#05070f;background:linear-gradient(135deg,#8b6cff,#2dd4ff);padding:13px 24px;border-radius:30px;text-decoration:none" style-hover="transform:translateY(-2px)">Secure Your AI Systems →</a>
+        </div>
+        <div style="border:1px solid rgba(255,255,255,.08);border-radius:18px;background:rgba(255,255,255,.02);padding:20px;display:flex;flex-direction:column;gap:10px">
+          <div style="display:flex;align-items:center;justify-content:space-between"><span style="font-size:12.5px;color:#cfe0f5;font-weight:600">AI Security Control Center</span><span style="font-size:11px;color:#b9a6ff;border:1px solid rgba(139,108,255,.3);border-radius:20px;padding:3px 9px">runtime</span></div>
+          <div style="display:flex;align-items:center;gap:11px;border:1px solid rgba(244,63,94,.3);background:rgba(244,63,94,.06);border-radius:11px;padding:11px"><span style="width:8px;height:8px;border-radius:50%;background:#f43f5e;flex:none"></span><div style="flex:1"><div style="font-size:12.5px;color:#eaf2ff">Prompt injection blocked</div><div style="font-size:10.5px;color:#9fb0c8">RAG endpoint · /support-bot</div></div><span style="font-size:10.5px;color:#f43f5e">CRITICAL</span></div>
+          <div style="display:flex;align-items:center;gap:11px;border:1px solid rgba(245,158,11,.3);background:rgba(245,158,11,.05);border-radius:11px;padding:11px"><span style="width:8px;height:8px;border-radius:50%;background:#f59e0b;flex:none"></span><div style="flex:1"><div style="font-size:12.5px;color:#eaf2ff">RAG leakage signal</div><div style="font-size:10.5px;color:#9fb0c8">Sensitive doc surfaced</div></div><span style="font-size:10.5px;color:#f59e0b">REVIEW</span></div>
+          <div style="display:flex;align-items:center;gap:11px;border:1px solid rgba(52,211,153,.25);background:rgba(52,211,153,.05);border-radius:11px;padding:11px"><span style="width:8px;height:8px;border-radius:50%;background:#34d399;flex:none"></span><div style="flex:1"><div style="font-size:12.5px;color:#eaf2ff">Agent action approved</div><div style="font-size:10.5px;color:#9fb0c8">Within policy · logged</div></div><span style="font-size:10.5px;color:#34d399">OK</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div id="cloud" style="scroll-margin-top:110px;border:1px solid rgba(255,255,255,.08);border-radius:22px;background:linear-gradient(165deg,rgba(255,255,255,.035),rgba(255,255,255,.01));padding:32px">
+      <span style="font-size:12px;letter-spacing:.2em;color:#7fe8ff">CLOUD SECURITY PRODUCTS</span>
+      <h2 style="font-family:'Space Grotesk';font-weight:700;font-size:26px;margin-top:8px">Cloud Posture & Identity Risk</h2>
+      <div style="display:grid;grid-template-columns:1fr;gap:14px;margin-top:20px" data-pgrid>
+        <div style="border:1px solid rgba(255,255,255,.07);border-radius:14px;padding:18px"><h4 style="font-family:'Space Grotesk';font-size:16px;font-weight:600">Cloud Posture Risk Monitor</h4><p style="margin-top:7px;font-size:13px;color:#9fb0c8;line-height:1.55">Misconfiguration detection, asset inventory, public-exposure and compliance mapping across AWS, Azure, GCP.</p></div>
+        <div style="border:1px solid rgba(255,255,255,.07);border-radius:14px;padding:18px"><h4 style="font-family:'Space Grotesk';font-size:16px;font-weight:600">Cloud Identity Risk Analyzer</h4><p style="margin-top:7px;font-size:13px;color:#9fb0c8;line-height:1.55">Excessive permission and privilege-escalation detection, dormant identity and service-account review.</p></div>
+        <div style="border:1px solid rgba(255,255,255,.07);border-radius:14px;padding:18px"><h4 style="font-family:'Space Grotesk';font-size:16px;font-weight:600">Cloud Workload Security Review</h4><p style="margin-top:7px;font-size:13px;color:#9fb0c8;line-height:1.55">Workload exposure mapping, container and Kubernetes misconfiguration checks, runtime risk indicators.</p></div>
+        <div style="border:1px solid rgba(255,255,255,.07);border-radius:14px;padding:18px"><h4 style="font-family:'Space Grotesk';font-size:16px;font-weight:600">Cloud DR & Backup Readiness</h4><p style="margin-top:7px;font-size:13px;color:#9fb0c8;line-height:1.55">Backup policy review, recovery-time mapping, restore validation and a resilience scorecard.</p></div>
+      </div>
+      <a href="Contact.dc.html" style="margin-top:22px;display:inline-flex;align-items:center;gap:9px;font-size:14px;font-weight:600;color:#2dd4ff;text-decoration:none">Assess Cloud Risk →</a>
+    </div>
+
+    <div style="display:grid;grid-template-columns:1fr;gap:22px" data-prow>
+      <div id="ai-soc" style="scroll-margin-top:110px;border:1px solid rgba(255,255,255,.08);border-radius:22px;background:linear-gradient(165deg,rgba(255,255,255,.035),rgba(255,255,255,.01));padding:30px">
+        <div style="width:46px;height:46px;border-radius:12px;background:rgba(52,211,153,.1);border:1px solid rgba(52,211,153,.3);display:flex;align-items:center;justify-content:center;color:#6ee7b7;margin-bottom:18px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h3.5l2.5-7 4 14 2.5-7H21"/></svg></div>
+        <h2 style="font-family:'Space Grotesk';font-weight:700;font-size:23px">AI SOC Tool</h2>
+        <p style="margin-top:10px;font-size:14px;line-height:1.6;color:#9fb0c8">Reduce alert fatigue and prioritize incidents — AI-assisted triage, threat correlation, analyst copilot, MITRE ATT&CK mapping and executive SOC dashboards.</p>
+        <a href="Contact.dc.html" style="margin-top:20px;display:inline-flex;align-items:center;gap:9px;font-size:14px;font-weight:600;color:#34d399;text-decoration:none">Request AI SOC Demo →</a>
+      </div>
+      <div id="mdr" style="scroll-margin-top:110px;border:1px solid rgba(255,255,255,.08);border-radius:22px;background:linear-gradient(165deg,rgba(255,255,255,.035),rgba(255,255,255,.01));padding:30px">
+        <div style="width:46px;height:46px;border-radius:12px;background:rgba(45,212,255,.1);border:1px solid rgba(45,212,255,.3);display:flex;align-items:center;justify-content:center;color:#7fe8ff;margin-bottom:18px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4.5" width="17" height="6" rx="1.5"/><rect x="3.5" y="13.5" width="17" height="6" rx="1.5"/><path d="M7 7.5h.01M7 16.5h.01"/></svg></div>
+        <h2 style="font-family:'Space Grotesk';font-weight:700;font-size:23px">MDR Platform</h2>
+        <p style="margin-top:10px;font-size:14px;line-height:1.6;color:#9fb0c8">Continuous monitoring, detection, investigation and response coordination — endpoint and cloud telemetry, containment workflows and monthly MDR reports.</p>
+        <a href="Contact.dc.html" style="margin-top:20px;display:inline-flex;align-items:center;gap:9px;font-size:14px;font-weight:600;color:#2dd4ff;text-decoration:none">Build MDR Plan →</a>
+      </div>
+    </div>
+
+    <div id="grc" style="scroll-margin-top:110px;border:1px solid rgba(255,255,255,.08);border-radius:22px;background:linear-gradient(165deg,rgba(255,255,255,.035),rgba(255,255,255,.01));padding:32px">
+      <span style="font-size:12px;letter-spacing:.2em;color:#7fe8ff">GRC & COMPLIANCE PRODUCTS</span>
+      <h2 style="font-family:'Space Grotesk';font-weight:700;font-size:26px;margin-top:8px">Governance, Risk & Compliance toolkit</h2>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:20px">
+        <span style="font-size:13px;color:#cfe0f5;border:1px solid rgba(255,255,255,.12);border-radius:20px;padding:8px 15px">GRC Ready Framework</span>
+        <span style="font-size:13px;color:#cfe0f5;border:1px solid rgba(255,255,255,.12);border-radius:20px;padding:8px 15px">Cyber Risk Register</span>
+        <span style="font-size:13px;color:#cfe0f5;border:1px solid rgba(255,255,255,.12);border-radius:20px;padding:8px 15px">Audit Evidence Tracker</span>
+        <span style="font-size:13px;color:#cfe0f5;border:1px solid rgba(255,255,255,.12);border-radius:20px;padding:8px 15px">DPDP Readiness Toolkit</span>
+        <span style="font-size:13px;color:#cfe0f5;border:1px solid rgba(255,255,255,.12);border-radius:20px;padding:8px 15px">Vendor Risk Assessment</span>
+        <span style="font-size:13px;color:#cfe0f5;border:1px solid rgba(255,255,255,.12);border-radius:20px;padding:8px 15px">Policy Management Pack</span>
+      </div>
+      <a href="Contact.dc.html" style="margin-top:22px;display:inline-flex;align-items:center;gap:9px;font-size:14px;font-weight:600;color:#2dd4ff;text-decoration:none">Start Compliance Readiness →</a>
+    </div>
+
+    <div style="margin-top:26px;border-radius:24px;padding:1px;background:linear-gradient(135deg,rgba(45,212,255,.5),rgba(139,108,255,.4))">
+      <div style="border-radius:23px;background:radial-gradient(120% 140% at 50% 0%,rgba(139,108,255,.12),transparent 55%),linear-gradient(160deg,#0a0e1d,#06080f);padding:56px 40px;text-align:center">
+        <h2 style="font-family:'Space Grotesk';font-weight:700;font-size:clamp(28px,3.6vw,46px);max-width:640px;margin:0 auto">See the platforms in action.</h2>
+        <p style="margin:16px auto 0;max-width:520px;font-size:16px;color:#9fb0c8">Request a product demo tailored to your AI, cloud and SOC environment.</p>
+        <a href="Contact.dc.html" style="margin-top:28px;display:inline-flex;align-items:center;gap:9px;font-size:15px;font-weight:700;color:#05070f;background:linear-gradient(135deg,#8b6cff,#2dd4ff);padding:15px 30px;border-radius:32px;text-decoration:none" style-hover="transform:translateY(-3px)">Request Product Demo →</a>
+      </div>
+    </div>
+  </section>
+
+  <dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  componentDidMount(){
+    const apply = () => {
+      const w = window.innerWidth;
+      document.querySelectorAll('[data-prow]').forEach(e => e.style.gridTemplateColumns = w > 860 ? '1fr 1fr' : '1fr');
+      document.querySelectorAll('[data-pgrid]').forEach(e => e.style.gridTemplateColumns = w > 620 ? '1fr 1fr' : '1fr');
+    };
+    apply(); this._a = apply;
+    window.addEventListener('resize', apply);
+  }
+  componentWillUnmount(){ window.removeEventListener('resize', this._a); }
+  renderVals(){ return {}; }
+}
+</script>
+</body>
+</html>

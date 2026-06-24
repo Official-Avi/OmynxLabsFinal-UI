@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:#05070f;color:#eaf2ff;font-family:'Inter',sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  ::selection{background:rgba(45,212,255,.25)}
+  input::placeholder{color:#5d6b82}
+  @keyframes omx-pulse{0%,100%{opacity:.45}50%{opacity:1}}
+</style>
+</helmet>
+
+<div data-screen-label="Resources" style="position:relative;width:100%;min-height:100vh;background:radial-gradient(120% 60% at 50% -5%,rgba(45,212,255,.1),transparent 55%),#05070f">
+  <dc-import name="SiteNav" active="Resources" hint-size="100%,80px"></dc-import>
+
+  <section style="position:relative;max-width:1240px;margin:0 auto;padding:160px 40px 40px;text-align:center">
+    <span style="display:inline-flex;align-items:center;gap:9px;padding:8px 16px;border:1px solid rgba(45,212,255,.3);border-radius:30px;background:rgba(45,212,255,.06);font-size:12px;letter-spacing:.2em;color:#7fe8ff;margin-bottom:24px"><span style="width:6px;height:6px;border-radius:50%;background:#2dd4ff;box-shadow:0 0 10px #2dd4ff;animation:omx-pulse 2s infinite"></span>RESOURCES</span>
+    <h1 style="font-family:'Space Grotesk';font-weight:700;font-size:clamp(34px,5vw,60px);line-height:1.04;letter-spacing:-.02em;max-width:860px;margin:0 auto">Cybersecurity, AI Security and <span style="background:linear-gradient(120deg,#2dd4ff,#8b6cff);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent">GRC insights.</span></h1>
+    <p style="margin:20px auto 0;max-width:660px;font-size:17px;line-height:1.6;color:#9fb0c8">Practical thought leadership for founders, CISOs, CTOs and security teams — plus our newsletter, capability note and the book "AI Security".</p>
+  </section>
+
+  <!-- BLOGS -->
+  <section id="blogs" style="position:relative;max-width:1240px;margin:0 auto;padding:40px 40px 20px;scroll-margin-top:100px">
+    <h2 style="font-family:'Space Grotesk';font-weight:700;font-size:clamp(24px,3vw,38px);margin-bottom:8px">Latest from the blog</h2>
+    <p style="font-size:15px;color:#9fb0c8;margin-bottom:28px">Thought leadership across AI Security, Cloud, GRC, VAPT and SOC.</p>
+    <div style="display:grid;grid-template-columns:1fr;gap:18px" data-bloggrid>
+      <a href="Contact.dc.html" data-card style="text-decoration:none;border:1px solid rgba(255,255,255,.08);border-radius:18px;overflow:hidden;background:linear-gradient(165deg,rgba(255,255,255,.035),rgba(255,255,255,.01));transition:border-color .35s,transform .35s" style-hover="border-color:rgba(139,108,255,.45);transform:translateY(-5px)">
+        <div style="height:120px;background:linear-gradient(135deg,rgba(139,108,255,.35),rgba(45,212,255,.18));display:flex;align-items:flex-end;padding:14px"><span style="font-size:11px;letter-spacing:.14em;color:#fff;background:rgba(0,0,0,.3);border-radius:20px;padding:5px 11px">AI SECURITY</span></div>
+        <div style="padding:20px"><h3 style="font-family:'Space Grotesk';font-size:16.5px;font-weight:600;line-height:1.3">Prompt Injection: The New Risk for Enterprise AI Systems</h3><p style="margin-top:9px;font-size:13px;color:#9fb0c8;line-height:1.55">Why prompt injection is the SQL-injection of the AI era — and how to defend RAG and agent systems.</p><div style="margin-top:14px;font-size:12px;color:#7c8aa3">Mayank Mishra · 6 min read</div></div>
+      </a>
+      <a href="Contact.dc.html" data-card style="text-decoration:none;border:1px solid rgba(255,255,255,.08);border-radius:18px;overflow:hidden;background:linear-gradient(165deg,rgba(255,255,255,.035),rgba(255,255,255,.01));transition:border-color .35s,transform .35s" style-hover="border-color:rgba(45,212,255,.45);transform:translateY(-5px)">
+        <div style="height:120px;background:linear-gradient(135deg,rgba(45,212,255,.3),rgba(52,211,153,.18));display:flex;align-items:flex-end;padding:14px"><span style="font-size:11px;letter-spacing:.14em;color:#fff;background:rgba(0,0,0,.3);border-radius:20px;padding:5px 11px">CLOUD SECURITY</span></div>
+        <div style="padding:20px"><h3 style="font-family:'Space Grotesk';font-size:16.5px;font-weight:600;line-height:1.3">Top Cloud Security Misconfigurations Enterprises Must Fix</h3><p style="margin-top:9px;font-size:13px;color:#9fb0c8;line-height:1.55">The handful of misconfigurations behind most cloud breaches across AWS, Azure and GCP.</p><div style="margin-top:14px;font-size:12px;color:#7c8aa3">Omynx Research Team · 5 min read</div></div>
+      </a>
+      <a href="Contact.dc.html" data-card style="text-decoration:none;border:1px solid rgba(255,255,255,.08);border-radius:18px;overflow:hidden;background:linear-gradient(165deg,rgba(255,255,255,.035),rgba(255,255,255,.01));transition:border-color .35s,transform .35s" style-hover="border-color:rgba(45,212,255,.45);transform:translateY(-5px)">
+        <div style="height:120px;background:linear-gradient(135deg,rgba(45,212,255,.28),rgba(139,108,255,.22));display:flex;align-items:flex-end;padding:14px"><span style="font-size:11px;letter-spacing:.14em;color:#fff;background:rgba(0,0,0,.3);border-radius:20px;padding:5px 11px">GRC</span></div>
+        <div style="padding:20px"><h3 style="font-family:'Space Grotesk';font-size:16.5px;font-weight:600;line-height:1.3">DPDP Readiness: What Indian Businesses Should Prepare</h3><p style="margin-top:9px;font-size:13px;color:#9fb0c8;line-height:1.55">A practical checklist to move from policy to audit-ready evidence under the DPDP Act.</p><div style="margin-top:14px;font-size:12px;color:#7c8aa3">Omynx Research Team · 7 min read</div></div>
+      </a>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:24px">
+      <span style="font-size:12px;color:#9fb0c8;border:1px solid rgba(255,255,255,.1);border-radius:20px;padding:6px 13px">AI Security</span>
+      <span style="font-size:12px;color:#9fb0c8;border:1px solid rgba(255,255,255,.1);border-radius:20px;padding:6px 13px">Cloud Security</span>
+      <span style="font-size:12px;color:#9fb0c8;border:1px solid rgba(255,255,255,.1);border-radius:20px;padding:6px 13px">GRC &amp; Compliance</span>
+      <span style="font-size:12px;color:#9fb0c8;border:1px solid rgba(255,255,255,.1);border-radius:20px;padding:6px 13px">VAPT &amp; AppSec</span>
+      <span style="font-size:12px;color:#9fb0c8;border:1px solid rgba(255,255,255,.1);border-radius:20px;padding:6px 13px">MDR &amp; SOC</span>
+      <span style="font-size:12px;color:#9fb0c8;border:1px solid rgba(255,255,255,.1);border-radius:20px;padding:6px 13px">Ransomware</span>
+    </div>
+  </section>
+
+  <!-- BOOK -->
+  <section id="book" style="position:relative;max-width:1240px;margin:0 auto;padding:50px 40px 20px;scroll-margin-top:100px">
+    <div style="border-radius:24px;padding:1px;background:linear-gradient(135deg,rgba(139,108,255,.5),rgba(45,212,255,.32),rgba(255,255,255,.05))">
+      <div style="border-radius:23px;background:linear-gradient(160deg,#0d1024,#080a16);padding:34px;display:grid;grid-template-columns:1fr;gap:30px;align-items:center" data-bookrow>
+        <div style="display:flex;justify-content:center">
+          <div style="width:190px;height:260px;border-radius:12px;background:linear-gradient(155deg,#1a2340,#0a0e1d);border:1px solid rgba(139,108,255,.3);box-shadow:0 30px 60px rgba(0,0,0,.5);display:flex;flex-direction:column;justify-content:space-between;padding:22px">
+            <span style="font-size:11px;letter-spacing:.2em;color:#b9a6ff">OMYNX LABS</span>
+            <div><div style="font-family:'Space Grotesk';font-weight:700;font-size:30px;line-height:1;background:linear-gradient(120deg,#2dd4ff,#8b6cff);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent">AI<br>Security</div><div style="margin-top:14px;font-size:11px;color:#9fb0c8">Mayank Mishra</div></div>
+          </div>
+        </div>
+        <div>
+          <span style="font-size:12px;letter-spacing:.2em;color:#b9a6ff">RESOURCE · BOOK</span>
+          <h2 style="font-family:'Space Grotesk';font-weight:700;font-size:28px;margin-top:8px">"AI Security" by Mayank Mishra</h2>
+          <p style="margin-top:12px;font-size:14.5px;line-height:1.65;color:#9fb0c8">A practical guide for securing AI systems, LLM applications, RAG pipelines, AI agents, MCP tools, AI SOC workflows and enterprise AI governance.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:16px">
+            <span style="font-size:12px;color:#cfe0f5;border:1px solid rgba(139,108,255,.3);border-radius:18px;padding:5px 11px">RAG Security</span>
+            <span style="font-size:12px;color:#cfe0f5;border:1px solid rgba(139,108,255,.3);border-radius:18px;padding:5px 11px">Prompt Injection</span>
+            <span style="font-size:12px;color:#cfe0f5;border:1px solid rgba(139,108,255,.3);border-radius:18px;padding:5px 11px">AI DLP</span>
+            <span style="font-size:12px;color:#cfe0f5;border:1px solid rgba(139,108,255,.3);border-radius:18px;padding:5px 11px">Agentic AI</span>
+            <span style="font-size:12px;color:#cfe0f5;border:1px solid rgba(139,108,255,.3);border-radius:18px;padding:5px 11px">MCP Security</span>
+            <span style="font-size:12px;color:#cfe0f5;border:1px solid rgba(139,108,255,.3);border-radius:18px;padding:5px 11px">Runtime Governance</span>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:22px">
+            <a href="https://www.amazon.in/dp/9378257283" target="_blank" rel="noopener" style="font-size:13.5px;font-weight:600;color:#05070f;background:linear-gradient(135deg,#2dd4ff,#8b6cff);padding:11px 20px;border-radius:26px;text-decoration:none">Buy on Amazon →</a>
+            <a href="https://blueroseone.com/store/product/ai-security" target="_blank" rel="noopener" style="font-size:13.5px;font-weight:600;color:#eaf2ff;border:1px solid rgba(255,255,255,.16);padding:11px 20px;border-radius:26px;text-decoration:none">BlueRose</a>
+            <a href="https://www.flipkart.com/product/p/itme?pid=9789378257285" target="_blank" rel="noopener" style="font-size:13.5px;font-weight:600;color:#eaf2ff;border:1px solid rgba(255,255,255,.16);padding:11px 20px;border-radius:26px;text-decoration:none">Flipkart</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section id="newsletter" style="position:relative;max-width:1240px;margin:0 auto;padding:50px 40px 20px;scroll-margin-top:100px">
+    <div style="display:grid;grid-template-columns:1fr;gap:24px" data-nlrow>
+      <div>
+        <h2 style="font-family:'Space Grotesk';font-weight:700;font-size:clamp(24px,3vw,38px);line-height:1.08">Omynx Cyber Intelligence Newsletter</h2>
+        <p style="margin-top:14px;font-size:15px;line-height:1.65;color:#9fb0c8;max-width:460px">A practical cybersecurity, AI security, cloud security and GRC newsletter for founders, CISOs, CTOs, IT leaders and enterprise teams.</p>
+        <div style="display:flex;flex-direction:column;gap:10px;margin-top:20px">
+          <div style="font-size:13.5px;color:#cfe0f5"><span style="color:#34d399">✓</span> AI Security &amp; cloud posture trends</div>
+          <div style="font-size:13.5px;color:#cfe0f5"><span style="color:#34d399">✓</span> VAPT lessons &amp; GRC readiness</div>
+          <div style="font-size:13.5px;color:#cfe0f5"><span style="color:#34d399">✓</span> Monthly cyber risk checklist</div>
+        </div>
+        <p style="margin-top:18px;font-size:12px;color:#6b7a93">We respect your inbox. No spam. Only practical cybersecurity insights and Omynx Labs updates.</p>
+      </div>
+      <div style="border-radius:22px;padding:1px;background:linear-gradient(135deg,rgba(45,212,255,.45),rgba(139,108,255,.35))">
+        <div style="border-radius:21px;background:linear-gradient(160deg,#0b1322,#070a14);padding:28px">
+          <div data-nlwrap>
+            <h3 style="font-family:'Space Grotesk';font-weight:600;font-size:19px">Subscribe to Cyber Intelligence</h3>
+            <form data-nlform style="margin-top:18px;display:flex;flex-direction:column;gap:13px">
+              <input required name="name" placeholder="Name" style="background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:12px 15px;font-size:14px;color:#eaf2ff;font-family:'Inter';outline:none" style-focus="border-color:rgba(45,212,255,.5)">
+              <input required name="email" type="email" placeholder="Work email" style="background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:12px 15px;font-size:14px;color:#eaf2ff;font-family:'Inter';outline:none" style-focus="border-color:rgba(45,212,255,.5)">
+              <select name="interest" style="background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:12px 15px;font-size:14px;color:#eaf2ff;font-family:'Inter';outline:none;cursor:pointer"><option style="background:#0b1322">Interest area · All Topics</option><option style="background:#0b1322">AI Security</option><option style="background:#0b1322">Cloud Security</option><option style="background:#0b1322">GRC</option><option style="background:#0b1322">VAPT</option><option style="background:#0b1322">MDR/SOC</option><option style="background:#0b1322">Virtual CISO</option><option style="background:#0b1322">Product Updates</option></select>
+              <button type="submit" style="margin-top:4px;font-size:14.5px;font-weight:700;color:#05070f;background:linear-gradient(135deg,#2dd4ff,#8b6cff);border:none;padding:13px;border-radius:26px;cursor:pointer" style-hover="transform:translateY(-2px)">Subscribe to Cyber Intelligence →</button>
+            </form>
+          </div>
+          <div data-nlok style="display:none;flex-direction:column;align-items:center;text-align:center;padding:18px 6px">
+            <div style="width:56px;height:56px;border-radius:50%;background:rgba(52,211,153,.12);border:1px solid rgba(52,211,153,.4);display:flex;align-items:center;justify-content:center;color:#34d399;margin-bottom:16px"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg></div>
+            <h3 style="font-family:'Space Grotesk';font-weight:700;font-size:19px">You're subscribed!</h3>
+            <p style="margin-top:8px;font-size:13.5px;color:#9fb0c8">Watch your inbox for the next Omynx Cyber Intelligence issue.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CASE STUDIES + CAPABILITY -->
+  <section style="position:relative;max-width:1240px;margin:0 auto;padding:50px 40px 90px">
+    <div style="display:grid;grid-template-columns:1fr;gap:18px" data-resrow>
+      <div id="case-studies" style="scroll-margin-top:100px;border:1px solid rgba(255,255,255,.08);border-radius:20px;background:linear-gradient(165deg,rgba(255,255,255,.035),rgba(255,255,255,.01));padding:28px">
+        <h3 style="font-family:'Space Grotesk';font-weight:600;font-size:19px">Case Studies</h3>
+        <p style="margin-top:10px;font-size:14px;color:#9fb0c8;line-height:1.6">Anonymised engagements across manufacturing, healthcare, SaaS and BFSI vendors — risk reduced, audits passed, AI shipped safely.</p>
+        <a href="Contact.dc.html" style="margin-top:16px;display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:#2dd4ff;text-decoration:none">Request case studies →</a>
+      </div>
+      <div id="capability" style="scroll-margin-top:100px;border:1px solid rgba(255,255,255,.08);border-radius:20px;background:linear-gradient(165deg,rgba(255,255,255,.035),rgba(255,255,255,.01));padding:28px">
+        <h3 style="font-family:'Space Grotesk';font-weight:600;font-size:19px">Capability Note</h3>
+        <p style="margin-top:10px;font-size:14px;color:#9fb0c8;line-height:1.6">A concise overview of Omynx Labs services, products, industries served and why enterprises choose us.</p>
+        <a href="Contact.dc.html" style="margin-top:16px;display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:#2dd4ff;text-decoration:none">Download Capability Note →</a>
+      </div>
+    </div>
+  </section>
+
+  <dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  componentDidMount(){
+    const apply = () => {
+      const w = window.innerWidth;
+      const bg = document.querySelector('[data-bloggrid]'); if (bg) bg.style.gridTemplateColumns = w > 820 ? 'repeat(3,1fr)' : (w > 560 ? 'repeat(2,1fr)' : '1fr');
+      const br = document.querySelector('[data-bookrow]'); if (br) br.style.gridTemplateColumns = w > 760 ? '240px 1fr' : '1fr';
+      const nl = document.querySelector('[data-nlrow]'); if (nl) nl.style.gridTemplateColumns = w > 820 ? '1fr 1fr' : '1fr';
+      const rr = document.querySelector('[data-resrow]'); if (rr) rr.style.gridTemplateColumns = w > 620 ? '1fr 1fr' : '1fr';
+    };
+    apply(); this._a = apply;
+    window.addEventListener('resize', apply);
+    const form = document.querySelector('[data-nlform]');
+    if (form){
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const wrap = document.querySelector('[data-nlwrap]');
+        const ok = document.querySelector('[data-nlok]');
+        if (wrap) wrap.style.display = 'none';
+        if (ok) ok.style.display = 'flex';
+      });
+    }
+  }
+  componentWillUnmount(){ window.removeEventListener('resize', this._a); }
+  renderVals(){ return {}; }
+}
+</script>
+</body>
+</html>
